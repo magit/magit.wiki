@@ -14,8 +14,6 @@ When a suggestion is rejected, then the user is usually encouraged to add an ent
 
 Proposed in https://github.com/magit/magit/issues/2137.
 
-+1
-
 ### `magit-dispatch-popup`
 #### add command `magit-reset`
 
@@ -25,8 +23,6 @@ Proposed in https://github.com/magit/magit/issues/2137.
 ```
 
 Proposed in https://github.com/magit/magit/issues/2141.
-
-+1
 
 ### `magit-patch-popup`
 #### add argument `--cover-letter`
