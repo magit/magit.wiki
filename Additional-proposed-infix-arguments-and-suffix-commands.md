@@ -5,11 +5,11 @@ How that is done is described in the [Magit-Popup manual](http://magit.vc/manual
 When a suggestion is rejected, then the user is usually encouraged to add an entry here. These entries serve as examples and you might even discover a suggested binding that you like but didn't think of yourself.
 
 ### `magit-log-popup`
-#### add argument `--no-merge`
+#### add argument `--no-merges`
 
 ```lisp
 (magit-define-popup-switch 'magit-log-popup
-  ?m "Omit merge commits" "--no-merge")
+  ?m "Omit merge commits" "--no-merges")
 ```
 
 Proposed in https://github.com/magit/magit/issues/2137.
