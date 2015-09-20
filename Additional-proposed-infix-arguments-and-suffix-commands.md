@@ -31,3 +31,5 @@ Proposed in https://github.com/magit/magit/issues/2141.
 (magit-define-popup-switch 'magit-patch-popup
   ?c "Generate cover letter" "--cover-letter")
 ```
+
+Proposed in https://github.com/magit/magit/pull/2233.
