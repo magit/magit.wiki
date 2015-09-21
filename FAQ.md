@@ -45,6 +45,10 @@ you use the command line to complete this one commit.
 
 http://www.lonecpluspluscoder.com/tag/git/ has some posts about improving performance by using the alternative "Git for Windows" installer, and Emacs integration thereof.
 
+### I do not have and *cannot* install the pre-requisites for Magit 2.x
+
+If there is no other option, you can still install the unsupported and obsolete version 1.x of Magit. See http://magit.vc/elpa/v1/
+
 ----
 
 You might also be interested in the following pages here on the wiki.
