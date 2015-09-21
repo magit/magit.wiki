@@ -1,4 +1,4 @@
-**This is completely unfinished.** [Here](ttps://github.com/magit/magit/issues/1743#issuecomment-76592075) you can find an earlier attempts to explain this using just words.
+**This is completely unfinished.** [Here](https://github.com/magit/magit/issues/1743#issuecomment-76592075) you can find an earlier attempts to explain this using just words.
 
 ----
 
