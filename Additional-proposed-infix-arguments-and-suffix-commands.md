@@ -33,3 +33,13 @@ Proposed in https://github.com/magit/magit/issues/2141.
 ```
 
 Proposed in https://github.com/magit/magit/pull/2233.
+
+### `magit-branch-popup`
+#### add argument `--orphan`
+
+```lisp
+(magit-define-popup-switch 'magit-branch-popup
+  ?o "Create an orphan branch" "--orphan")
+```
+
+Proposed in https://github.com/magit/magit/pull/2030.
