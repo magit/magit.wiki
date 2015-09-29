@@ -2,7 +2,7 @@
 
 ----
 
-Here I try to provide a demo of how a Ediff session with only only to
+Here I try to provide a demo of how a Ediff session with only two
 buffers is insufficient to stage, unstage, or discard changes.  For a
 vcs that doesn't have a concept of an index, two buffers are
 sufficient, but this is Git.
