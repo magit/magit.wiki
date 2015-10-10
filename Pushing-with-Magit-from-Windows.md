@@ -12,14 +12,21 @@
 
 # Introduction
 
-Under Windows, Magit is unable to intercept the password prompt from
-Git, so operations requiring a password will hang indefinitely. It's
-possible to work around this by configuring Git so that Magit doesn't
+Windows does not have the concept of a [PTY](https://en.wikipedia.org/wiki/Pseudo_terminal), so there is no way for Emacs to intercept password prompts from Git. You will get an error message like
+```
+bash: /dev/tty: No such device or address
+error: failed to execute prompt script (exit code 1)
+fatal: could not read Username for 'https://github.com': No error
+```
+
+NOTE: Git for Windows 1.x simply hangs indefinitely.
+
+It's possible to work around this by configuring Git so that Magit doesn't
 need to send it a password, there are several methods to do this.
 
-The following assumes native Emacs and [Git for Windows][wgit].
+The following assumes native Emacs and [Git for Windows][wgit] (version 2 or greater is highly recommended).
 
-[wgit]: https://msysgit.github.io/
+[wgit]: https://git-for-windows.github.io/
 
 ## Before starting: set `HOME`
 
@@ -60,7 +67,9 @@ Pros:
 comes builtin with git.
 
 Cons:
-- If you press cancel at the prompt Magit will still hang.
+- The GUI prompt doesn't mesh so nicely with Emacs
+
+NOTE: In Git for Windows 1.x, if you press cancel at the prompt Magit will still hang.
 
 **Troubleshooting**
 
@@ -102,6 +111,14 @@ If an OpenSSH key is protected by a passphrase, it can be used with
 Magit by caching the passphrase with ssh-agent. Install the
 [ssh-agency] package to manage this for you.
 
+Also add
+
+    (setenv "SSH_ASKPASS" "git-gui--askpass")
+
+to your init file to get a graphical prompt on the first where
+you need to enter your passphrase (the alternative is ssh-agency
+pops up a console cmd.exe style window).
+
 Pros:
 - No additional installation (apart from a small Emacs package)
 needed: OpenSSH comes installed with Git for Windows.
@@ -116,11 +133,12 @@ Cons:
 [ssh-agent]: https://help.github.com/articles/working-with-ssh-key-passphrases/#platform-windows
 [ssh-agency]: https://github.com/magit/ssh-agency
 
-Note: in theory it should be possible to use `SSH_ASKPASS` to get a
-GUI prompt similar to `GIT_ASKPASS`, but it requires passing the
-`DETACHED_PROCESS` flag to CreateProcess (see
-http://stackoverflow.com/questions/10960269/git-ssh-askpass-on-windows),
-which Emacs does not do.
+
+Note: The `SSH_ASKPASS` setting does not work with Git for
+Windows 1.x (see
+http://stackoverflow.com/questions/10960269/git-ssh-askpass-on-windows).
+*If you have a reference to where/when/how this was fixed in Git for
+Windows 2.x please edit it in*.
 
 **Troubleshooting**
 
