@@ -95,8 +95,8 @@ before.
 * Back in the status buffer, stage the result `s`/`S`.
 * Move to the staged change and reverse it again, again using `v`.
 
-Add this point the index contains the reversal and the working tree
-the reversal of the reversal. I you did unstage the staged changes you
+At this point the index contains the reversal and the working tree
+the reversal of the reversal. If you unstage the staged changes you
 would end up with an unmodified working tree.
 
 * Now amend the staged changes (the partial reversal) to `HEAD` using `c e`.
