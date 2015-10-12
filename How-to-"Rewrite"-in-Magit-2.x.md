@@ -28,6 +28,8 @@ To use "Rebase interactive" (I'll refer to this as "R -i" from now on) in Magit,
 2. This opens the log view where you select (using `.`) the base commit. Only the commits from the base commit to HEAD will be included in the rebase.
 3. The next step is the appearence of `git-rebase-todo` buffer, where you can perform actions on individual commits (but, not on their contents). You can rearrange commits, mark them for editing, amending, squash, fixup, etc'.  This corresponds exactly to the use of `git rebase -i` on the commandline. If you do not mark
 any commits for further editing, Hitting C-c C-c will execute the rebase and you're done.  
+**Note**: Admirers of V1.x's "Rewrite", for ultimate contro simply mark all the commits for "edit"
+and do all your work in the next step.
 4. If you've marked some commits for editing (of some kind), the status buffer is now switched to interactive rebase mode. You will see a list of the commits included in the rebase and you can now proceed to rewrite
 the history with a great amount of control.
 **Note**: Admirers of V1.x's "Rewrite", this is where you want to be.
