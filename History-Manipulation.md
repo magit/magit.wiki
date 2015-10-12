@@ -30,23 +30,17 @@ documentation follows below.
 * `a`: apply changes at point (including commits)
 * `A`: Start, continue etc. cherry-pick
 * `c`: Various commit variants
-* `e` and `r`: Start, continue etc. rebase [1]
+* `r`: Start, continue etc. rebase
 * `k`: discard change at point
 * `v` on non-commit: reverse change at point
 * `v` on commit: revert but don't commit the commit at point or
-  commits in region [2]
+  commits in region [1]
 * `V`: Start, continue etc. revert
 * `w`: Start, continue etc. applying patches (from files or mailbox)
 * `W`: create patch files
 * `x`: reset to commit (`C-u x` hard reset)
 
-[1] Both `e` and `r` are bound to `magit-rebase-popup`, so that we can
-both `e e` for an interactive rebase as well as `r r` for a
-non-interactive rebase. **Edit:** I will likely remove the `e` binding,
-there are already not enough keys without binding two keys to the same
-command.
-
-[2] Here the distinction between "revert" and "reverse" blurs a bit.
+[1] Here the distinction between "revert" and "reverse" blurs a bit.
 Both terms would make sense, but for consistency with Git (`git revert
 --no-commit`) we use "revert" even though we use the same key binding
 as the one which generally does "reverse".
