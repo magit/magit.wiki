@@ -22,3 +22,4 @@
 * [[Pushing from Windows|Pushing with Magit from Windows]]
 * [[History Manipulation|History Manipulation]]
 * [[Tips and Tricks|Tips and Tricks]]
+* [[How to "Rewrite" in Magit 2.x|How to "Rewrite" in Magit 2.x]]
