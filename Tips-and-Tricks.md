@@ -13,7 +13,7 @@ This page is dedicated to tips n' tricks. Feel free to add you own.
   * TRAMP support
   
 * branches
-  * the branch manager shows how many commits each branch differs by
+  * The branch manager ("show refs") <kbd>y</kbd> shows how many commits each branch differs by
 
 ### Compatibility table
 
