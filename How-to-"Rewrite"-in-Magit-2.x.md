@@ -1,28 +1,23 @@
 ### What *is* Rewrite, actually?
 
-The [Rewrite](http://Magit.vc/manual/1.4/Magit/Rewriting.html#Rewriting) feature in 1.x was exquisitely useful to some users and incomprehensible to others. It enabled users to rewrite commit history, allowing them to incrementally rework commit by commit by moving hunks between commits, eliminating or creating new interim commits, rewording commit messages, etc'.  You could describe it as a wacky mix of `git rebase -i`, `git add -p`, `git commit -a`, `git cherry-pick` and perhaps a few other things.
+The [Rewrite](http://Magit.vc/manual/1.4/Magit/Rewriting.html#Rewriting) feature in 1.x was exquisitely useful to some users and incomprehensible to others. It enabled users to rewrite commit history, working incrementally to clean up their history commit by commit, by moving hunks around between commits, eliminating or creating new interim commits, rewording commit messages, etc'.  You could describe it as a wacky mix of `git rebase -i`, `git add -p`, `git commit -a`, `git cherry-pick` and perhaps a few other things.
 
 ### Sounds great, so what happened?
 
-"Rewrite" was removed from v2.x (See [#966](https://github.com/Magit/Magit/issues/2330)) as part of the large scale rewrite of Magit, and replaced by enhanced facilities in v2.x. In general "Rewrite" has been
-subsumed into "Rebase Interactive", and in many cases you can simply use the new commands added
-to the "Rebase" popup (Reword, Amend, Extend, Fixup etc') directly, without resorting to rewrite.
+"Rewrite" was removed from v2.x (See [#966](https://github.com/Magit/Magit/issues/2330)) as part of a large scale rewrite of Magit and replaced by enhanced facilities in wat became Magit v2.x. In general "Rewrite" has been subsumed into "Rebase Interactive" but in many cases you can now simply use the new commands added
+to the "Rebase" popup (Reword, Extend, Instant/Fixup etc') directly, without resorting to rewrite.
 
-### `git rebase -i`? I use that all the time
+### `git rebase -i`? I use that all the time...
 
-Magit's "Rebase Interactive" should be familiar to you If that's the case, but it has a few tricks
-up its sleeves too. It's a powerful tool and can seem complicated at first. Trust me, if you use
-git often (and of course, you do) it is well worth the effort to get to grips with. And, If you've never
-learned to use `git rebase -i`, you're really missing out on something that will transform how you work.
+Magit's "Rebase Interactive" should be familiar to you If that's the case, but it also has a few new tricks
+up its sleeves as well. Like many powerful tools it seem intimidating at first but, trust me, if you use
+git often (and of course, you do) there are few things that level up your abilities as mastering this skill. If you've never learned to use `git rebase -i` on the command line, let alone magit's powerful version of it, you're really missing out on the good things in (coding) life. Make the effort, it'll be worth it.
 
-Rather than pointing out the differences between the original "Rewrite" and Magit 2.x way of doing things,
-let's just have ourselves a little tutorial on how to get things done. By the end, you should have
-a firm grasp of how to use "Rebase Interactive" to great effect with Magit 2.x and if you're used
-to "Rewrite" you'll probably agree Magit 2.x is just as capable if not more so.
+Instead of pointing out the differences between v1.x's "Rewrite" and Magit 2.x new and improved "Interactive rebase", we'll just have ourselves a little tutorial on how to things work now. By the end of it you should not only have a firm grasp on how to use v2.x "Rebase Interactive" to great effect,  but if you're a long time user of "Rewrite" you'll probably agree that Magit 2.x is just as capable, and in some ways more so.
 
-### Ok, so how does it work?
+### Show Me How It Works
 
-To use "Rebase interactive" (I'll refer to this as "R -i" from now on) in Magit, the user follows these steps:
+Using "Rebase interactive" in Magit, looks something like this:
 
 1. From the Rebase pop up you select "Rebase interactive".
 2. This opens the log view where you select (using `.`) the base commit. Only the commits from the base commit to HEAD will be included in the rebase.
