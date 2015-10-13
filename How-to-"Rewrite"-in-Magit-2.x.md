@@ -1,6 +1,6 @@
 ### What *is* Rewrite, actually?
 
-The [Rewrite](http://Magit.vc/manual/1.4/Magit/Rewriting.html#Rewriting) feature in 1.x was exquisitely useful to some users and incomprehensible to others. It enabled users to rewrite commit history, allowing them to incrementally rework commit by commit by moving hunks between commits, eliminating or creating new interim commits, rewording commit messages, etc'.  You could describe it as a wacky mix of `git rebase -i`, 'git add -p`, `git commit -a`, `git cherry-pick` and perhaps a few other things.
+The [Rewrite](http://Magit.vc/manual/1.4/Magit/Rewriting.html#Rewriting) feature in 1.x was exquisitely useful to some users and incomprehensible to others. It enabled users to rewrite commit history, allowing them to incrementally rework commit by commit by moving hunks between commits, eliminating or creating new interim commits, rewording commit messages, etc'.  You could describe it as a wacky mix of `git rebase -i`, `git add -p`, `git commit -a`, `git cherry-pick` and perhaps a few other things.
 
 ### Sounds great, so what happened?
 
