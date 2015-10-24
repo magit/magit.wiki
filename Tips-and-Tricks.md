@@ -1,6 +1,6 @@
 This page is dedicated to tips n' tricks. Feel free to add you own.
 
-### New features
+### New features in v2.x
 
 * commit
   * <kbd>c F</kbd> instant fixup
@@ -14,6 +14,12 @@ This page is dedicated to tips n' tricks. Feel free to add you own.
   
 * branches
   * The branch manager ("show refs") <kbd>y</kbd> shows how many commits each branch differs by
+
+## Features you might have missed
+
+### Ignoring whitespace changes in status diffs
+<kbd>D -b g</kbd> 
+Toggles the "--ignore-space-change` switch in the  `magit-diff-refresh-popup`.
 
 ### Compatibility table
 
