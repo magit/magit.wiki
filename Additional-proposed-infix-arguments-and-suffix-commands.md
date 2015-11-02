@@ -14,6 +14,18 @@ When a suggestion is rejected, then the user is usually encouraged to add an ent
 
 Proposed in https://github.com/magit/magit/issues/2137.
 
+#### add argument `--date-order`
+
+```lisp
+(magit-define-popup-switch
+  'magit-log-popup
+  ?s "Always sort by date" "--date-order")
+
+;; (add-to-list 'magit-log-arguments "--date-order")
+```
+
+The second line adds the option to the list of default options; use the switch to turn it off then.
+
 ### `magit-commit-popup`
 #### add argument `--date=`
 
