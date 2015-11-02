@@ -24,7 +24,7 @@ Proposed in https://github.com/magit/magit/issues/2137.
 ;; (add-to-list 'magit-log-arguments "--date-order")
 ```
 
-The second line adds the flag to the list of default arguments; use the switch to turn it off then.
+The commented line would add the flag to the list of default arguments; you can use the switch to turn it off then.
 
 ### `magit-commit-popup`
 #### add argument `--date=`
