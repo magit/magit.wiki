@@ -14,6 +14,16 @@ When a suggestion is rejected, then the user is usually encouraged to add an ent
 
 Proposed in https://github.com/magit/magit/issues/2137.
 
+### `magit-commit-popup`
+#### add argument `--date=`
+
+```lisp
+(magit-define-popup-option 'magit-commit-popup
+  ?D "Override the author date" "--date=" #'read-from-minibuffer)
+```
+
+Proposed in https://github.com/magit/magit/issues/2307.
+
 ### `magit-dispatch-popup`
 #### add command `magit-reset`
 
