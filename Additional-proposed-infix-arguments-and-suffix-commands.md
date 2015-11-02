@@ -26,6 +26,8 @@ Proposed in https://github.com/magit/magit/issues/2137.
 
 The commented line would add the flag to the list of default arguments; you can use the switch to turn it off then.
 
+Proposed only here.
+
 ### `magit-commit-popup`
 #### add argument `--date=`
 
