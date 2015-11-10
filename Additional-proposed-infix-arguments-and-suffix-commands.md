@@ -28,14 +28,14 @@ The commented line would add the flag to the list of default arguments; you can 
 
 Proposed only here.
 
-### add an action to view the wip log
+#### add an action to view the wip log
 
 ```
 (magit-define-popup-action 'magit-log-popup
    ?w "Wip" 'magit-wip-log-current)
 ```
 
-This displays a log of wip saves created with one of the wip modes.  Note that these modes are currently not active by default, you must enable them explicitly.
+This displays a log of wip saves created with one of the Magit wip modes.  Note that none of these modes is currently active by default, you must enable them explicitly in your config.
 
 Proposed in https://github.com/magit/magit/issues/2151.
 
