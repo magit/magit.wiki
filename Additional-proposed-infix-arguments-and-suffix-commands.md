@@ -28,6 +28,17 @@ The commented line would add the flag to the list of default arguments; you can 
 
 Proposed only here.
 
+### add an action to view the wip log
+
+```
+(magit-define-popup-action 'magit-log-popup
+   ?w "Wip" 'magit-wip-log-current)
+```
+
+This displays a log of wip saves created with one of the wip modes.  Note that these modes are currently not active by default, you must enable them explicitly.
+
+Proposed in https://github.com/magit/magit/issues/2151.
+
 ### `magit-commit-popup`
 #### add argument `--date=`
 
