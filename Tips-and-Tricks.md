@@ -19,7 +19,7 @@ This page is dedicated to tips n' tricks. Feel free to add you own.
 
 ### Ignoring whitespace changes in status diffs
 <kbd>D -b g</kbd> 
-Toggles the "--ignore-space-change` switch in the  `magit-diff-refresh-popup`.
+Toggles the `--ignore-space-change` switch in the  `magit-diff-refresh-popup`.
 
 ### Compatibility table
 
