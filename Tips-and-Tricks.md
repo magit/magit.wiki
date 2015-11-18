@@ -50,14 +50,18 @@ appropriate Magit status buffer.  This does require some setup, see
 ### Show staged and unstaged changes, but nothing else
 
 ```lisp
+(define-derived-mode magit-staging-mode magit-status-mode "Magit staging"
+  "Mode for showing staged and unstaged changes."
+  :group 'magit-status)
+
+(defun magit-staging-refresh-buffer ()
+  (magit-insert-section (status)
+    (magit-insert-unstaged-changes)
+    (magit-insert-staged-changes)))
+
 (defun magit-staging ()
   (interactive)
-  (magit-mode-setup "*magit-staging: %a*" nil
-                    #'magit-status-mode
-                    (lambda ()
-                      (magit-insert-section (status)
-                        (magit-insert-unstaged-changes)
-                        (magit-insert-staged-changes)))))
+  (magit-mode-setup #'magit-staging-mode))
 ```
 
 Also see https://github.com/magit/magit/issues/2219.
