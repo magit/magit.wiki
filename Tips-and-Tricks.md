@@ -1,6 +1,6 @@
 This page is dedicated to tips n' tricks. Feel free to add you own.
 
-### New features in v2.x
+### A random selection of new features in v2.x
 
 * commit
   * <kbd>c F</kbd> instant fixup
