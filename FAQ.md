@@ -20,6 +20,10 @@ functionality is now found in `magit-show-refs-popup` bound to
 
 Lunaryorn explains it well here: http://www.lunaryorn.com/2015/11/29/reproduce-bugs-in-emacs-Q.html.
 
+### Symbol's value as function is void --some
+
+Update `dash` and then it will be defined.
+
 ----
 
 You might also be interested in the following pages here on the wiki.
