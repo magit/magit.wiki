@@ -20,7 +20,7 @@ to an existing commit, or when merging.
 
 Magit (With-Editor actually) has to determine an Emacsclient
 executable which is compatible with the running Emacs instance, and
-that is problematic for two reasons.
+that is problematic for three reasons.
 
 1. On some platforms installing Emacs does not cause its executables
    to be placed on `$PATH`.  We work around this by also looking in
