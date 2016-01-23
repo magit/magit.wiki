@@ -30,9 +30,9 @@ Proposed only here.
 
 #### add an action to view the wip log
 
-```
+```lisp
 (magit-define-popup-action 'magit-log-popup
-   ?w "Wip" 'magit-wip-log-current)
+  ?w "Wip" 'magit-wip-log-current)
 ```
 
 This displays a log of wip saves created with one of the Magit wip modes.  Note that none of these modes is currently active by default, you must enable them explicitly in your config.
