@@ -62,7 +62,7 @@ Two concrete workflow issue have been raised.
 When Magit stops at a commit during a sequence action, either because
 that was requested by the user or due to a conflict, then the cursor
 is automatically places on the stopped at commit.  So in order to
-reset to the previous commit, all you have to do is this: `p x RET`.
+reset to the previous commit, all you have to do is this: `n x RET`.
 
 Resetting to `HEAD~` causes the message of `HEAD` to be saved in the
 commit message ring, which can be accessed in the commit message
