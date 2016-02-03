@@ -28,6 +28,16 @@ The commented line would add the flag to the list of default arguments; you can 
 
 Proposed only here.
 
+#### add argument `--first-parent`
+
+```lisp
+(magit-define-popup-switch
+  'magit-log-popup
+  ?1 "First parent" "--first-parent")
+```
+
+Proposed in https://github.com/magit/magit/pull/2538.
+
 #### add an action to view the wip log
 
 ```lisp
