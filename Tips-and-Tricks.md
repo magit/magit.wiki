@@ -66,11 +66,11 @@ appropriate Magit status buffer.  This does require some setup, see
 
 Also see https://github.com/magit/magit/issues/2219.
 
-### Add a safety net query to `magit-push-current-to-upstream` (i.e. the `P u` binding)
+### Ask for confirmation before pushing to origin/master
 
 The convenient keybindings for magit actions can make it awfully easy to unintentionally do something bad that you would never do if you had to type out the git commands, and pushing to upstream -- typically `origin/master` -- isn't always easy to recover from.
 
-The following advice adds a `yes-or-no-p` query to that command. If you generally want to push to your push remote, and only occasionally want to push to upstream, you may find this a convenient safety net.
+The following advice adds a `yes-or-no-p` query to the `magit-push-current-to-upstream` command (i.e. the `P u` binding). If you generally want to push to your push remote, and only occasionally want to push to upstream, you may find this a convenient safety net.
 
 
 ```
@@ -99,7 +99,7 @@ Advice to `magit-push-current-to-upstream' triggers this query."
 (ad-activate 'magit-git-push)
 ```
 
-### Prevent accidental checkouts from the branch/ref manager buffer
+### Prevent accidental checkouts from the branch/ref manager
 
 I kept on typing `RET` in the ref manager buffer, expecting to view the HEAD commit of the branch in question, and finding that I'd checked it out instead, which is quite time-consuming to do (and then revert) when you have a large repository + old refs + many tracked buffers visited.
 
