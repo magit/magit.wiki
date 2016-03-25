@@ -37,7 +37,7 @@
 ***
 
 <p align="center">
-  <img src="http://magit.vc/img/r.png" align="top">
+  <img src="http://magit.vc/img/L.png" align="top">
   User who haven't read the
   <a href="http://magit.vc/manual/magit/FAQ.html"><b>FAQ</b></a>
   are frequently surprised that:
