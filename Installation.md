@@ -5,7 +5,7 @@ Below you find instructions on how to install **`1.4.2`**, before the
 release of `2.1.0`.
 
 If you want to install the `2.0.50` pre-release now, then instead
-follow [these](http://magit.vc/manual/magit/Installation.html)
+follow [these](https://magit.vc/manual/magit/Installation.html)
 instructions.
 
 ***
@@ -38,7 +38,7 @@ one of these archives, by adding the following to you init file.
 ```lisp
 (require 'package)
 (add-to-list 'package-archives
-             '("melpa" . "http://melpa.org/packages/") t)
+             '("melpa" . "https://melpa.org/packages/") t)
 ```
 
 **to use Melpa-stable**
@@ -46,15 +46,7 @@ one of these archives, by adding the following to you init file.
 ```lisp
 (require 'package)
 (add-to-list 'package-archives
-             '("melpa-stable" . "http://stable.melpa.org/packages/") t)
-```
-
-**to use Marmalade**
-
-```lisp
-(require 'package)
-(add-to-list 'package-archives
-             '("marmalade" . "http://marmalade-repo.org/packages/") t)
+             '("melpa-stable" . "https://stable.melpa.org/packages/") t)
 ```
 
 You can use multiple of these package archives at the same time, but

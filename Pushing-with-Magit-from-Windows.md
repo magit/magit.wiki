@@ -46,7 +46,7 @@ for more information.
 Note that you should move your config files from whichever `HOME` you
 didn't choose to the new common one.
 
-[win-env]: http://superuser.com/questions/284342/what-are-path-and-other-environment-variables-and-how-can-i-set-or-use-them/284351#284351
+[win-env]: https://superuser.com/questions/284342/what-are-path-and-other-environment-variables-and-how-can-i-set-or-use-them/284351#284351
 
 
 # git-gui--askpass
@@ -136,7 +136,7 @@ Cons:
 
 Note: The `SSH_ASKPASS` setting does not work with Git for
 Windows 1.x (see
-http://stackoverflow.com/questions/10960269/git-ssh-askpass-on-windows).
+https://stackoverflow.com/questions/10960269/git-ssh-askpass-on-windows).
 *If you have a reference to where/when/how this was fixed in Git for
 Windows 2.x please edit it in*.
 
@@ -185,7 +185,7 @@ pagent (its ssh-agent equivalent) is GUI based, and is accessible from
 an icon in the system tray.
 
 1. Download plink.exe, pagent.exe, and puttygen.exe from
-http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html.
+https://www.chiark.greenend.org.uk/~sgtatham/putty/download.html.
 2. Set the `GIT_SSH` variable to the full path of plink.exe.
 3. Generate (or import an existing OpenSSH) private key using puttygen.exe.
 4. Install the public key on the remote (as for OpenSSH the exact

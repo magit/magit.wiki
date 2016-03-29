@@ -1,17 +1,17 @@
 [wiki](https://github.com/magit/magit/wiki) |
-[home](http://magit.vc) |
+[home](https://magit.vc) |
 [repo](https://github.com/magit/magit)
 
 ***
 ## Manuals
-* [Magit](http://magit.vc/manual/magit)
-* [Magit-Popup](http://magit.vc/manual/magit-popup)
-* [With-Editor](http://magit.vc/manual/with-editor)
+* [Magit](https://magit.vc/manual/magit)
+* [Magit-Popup](https://magit.vc/manual/magit-popup)
+* [With-Editor](https://magit.vc/manual/with-editor)
 
 ***
 ## FAQ
 
-* [FAQ](http://magit.vc/manual/magit/FAQ.html)
+* [FAQ](https://magit.vc/manual/magit/FAQ.html)
 * [[FAQ+ (recent additions)|FAQ]]
 
 ***

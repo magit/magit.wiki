@@ -1,6 +1,6 @@
 Please also see the [release announcement](/2016/01/18/magit-2.4)
 for **v2.4** and the documentation about
-[Branching](http://magit.vc/manual/magit/Branching.html).
+[Branching](https://magit.vc/manual/magit/Branching.html).
 
 ## What changed?
 

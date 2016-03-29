@@ -49,5 +49,5 @@ that is problematic for three reasons.
 
 ### Still doesn't work for me!
 
-See [Configuring With-Editor](http://magit.vc/manual/with-editor/Configuring-With_002dEditor.html)
-and [Debugging With-Editor](http://magit.vc/manual/with-editor/Debugging.html).
+See [Configuring With-Editor](https://magit.vc/manual/with-editor/Configuring-With_002dEditor.html)
+and [Debugging With-Editor](https://magit.vc/manual/with-editor/Debugging.html).
