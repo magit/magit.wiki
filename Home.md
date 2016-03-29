@@ -33,37 +33,29 @@
     Please consider supporting development by making a
     <a href="https://magit.vc/donations.html">donation</a>.
   </b>
+  </br></br>
+  <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=TGDUK5VGB78XA">
+    <img alt="Donate" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif">
+  </a>
+  </br>
+  <a class="small" href="https://magit.vc/donations.html">(other donation methods)</a>
 </p>
-***
-
-<p align="center">
-  <img src="https://magit.vc/img/r.png" align="top">
-  User who haven't read the
-  <a href="https://magit.vc/manual/magit/FAQ.html"><b>FAQ</b></a>
-  are frequently surprised that:
-</p>
-
-- Magit 2.1 and later (aka > 20150701) requires at least
-  Emacs 24.4 and Git 1.9.4.
-- The branch manager has moved to <kbd>y</kbd>.
-
 ***
 
 Support
 =======
 
-**When something doesn't work as expected then please first see the
-[FAQ][faq].** Then also try the list of [open issues][issues] and use
+When something doesn't work as expected then please first see the
+[FAQ][faq].  Then also try the list of [open issues][issues] and use
 the search box at the top of that page to find older related issues.
 You should also consult the [manual][manual] and ask a general-purpose
 search engine.
 
-If everything else fails then ask for help on the
-**[Emacs Stackexchange site][forum]**, the
-[mailing list][list], or the
-[Gitter chat][chat].
+If that doesn't answer your question, then ask for help on the
+**[Emacs Stackexchange site][forum]**, the [mailing list][list], or
+the [Gitter chat][chat].
 
-**Please do NOT use the Github issue tracker for support requests.**
+**Please do NOT use the GitHub issue tracker for support requests.**
 **We only use it for feature requests and bug reports.**
 
 Contributing
@@ -71,7 +63,7 @@ Contributing
 
 To report bugs and suggest new feature use the
 [issue tracker][issues].  If you have some code which you would like
-to be merged, then open a [pull requests][pulls]. Please also see
+to be merged, then open a [pull request][pulls]. Please also see
 [CONTRIBUTING.md][contrib].
 
 Acknowledgments
