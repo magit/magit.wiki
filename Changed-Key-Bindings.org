@@ -9,5 +9,5 @@ TODO complete this
 |--------------------+-----------+-----+----------------------------------------|
 | Branch manager     | ~b v~ / ~M v~ | ~y~   | manager superseded by "Refs Buffer"    |
 | Wazzup             |           | ~y~   | wazzup superseded by "Refs Buffer"     |
-| Log all branches   | ~l -al l~   |     |                                        |
+| Log all branches   | ~l -al l~   | ~l b~    |                                        |
 | Interactive rebase | ~E~         | ~r e~ | all rebase variants share the ~r~ prefix |
