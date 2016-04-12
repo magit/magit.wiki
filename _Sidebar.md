@@ -18,8 +18,7 @@
 ## Tutorials
 
 * [[Cheatsheet|Cheatsheet]]
-* [[Changed Key Bindings|Changed Key Bindings]]
 * [[Pushing from Windows|Pushing with Magit from Windows]]
 * [[History Manipulation|History Manipulation]]
-* [[How to "Rewrite" in Magit 2.x|How to "Rewrite" in Magit 2.x]]
 * [[Tips and Tricks|Tips and Tricks]]
+* [[Additional proposed infix arguments and suffix commands|Additional proposed infix arguments and suffix commands]]
