@@ -191,7 +191,7 @@ https://www.chiark.greenend.org.uk/~sgtatham/putty/download.html.
 4. Install the public key on the remote (as for OpenSSH the exact
 procedure here depends on the server).
 5. Start pagent.exe and add the key.
-6. 1st time connecting to a host only: execute `"plink
+6. 1st time connecting to a host only: execute `plink
    <user>@<hostname>` and answer yes to add the host's key to the list
    of known hosts.
 
@@ -209,6 +209,11 @@ Cons:
 
 **Troubleshooting**
 
-Check that your remote is using an SSH url.
+- Check that your remote is using an SSH url.
 
-Check the output from running `plink <user>@<hostname>` from cmd.exe.
+- Check that `(getenv "SSH_GIT")` returns the full path to `plink.exe`, so you should get something like `plink: Release 0.64` when evaluating the code below:
+```elisp
+(shell-command-to-string (concat (getenv "SSH_GIT") " -V"))
+```
+
+- Check the output from running `plink <user>@<hostname>` from cmd.exe.
