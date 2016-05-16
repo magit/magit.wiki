@@ -30,7 +30,7 @@ and/or that does so now."
                          #'string<)))
       (--when-let (find-buffer-visiting (expand-file-name file topdir))
         (with-current-buffer it
-          (run-hook 'magit-update-uncommitted-buffer-hook))))))
+          (run-hooks 'magit-update-uncommitted-buffer-hook))))))
 
 (add-hook 'magit-post-refresh-hook #'magit-update-uncommitted-buffers)
 ```
