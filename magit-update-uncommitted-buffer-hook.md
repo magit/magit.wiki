@@ -1,6 +1,6 @@
 Magit no longer provides a hook which is run in each buffer that visits a file that is being tracked in the current repository whenever it refreshes the current Magit buffer. It used to provide such a hook and made use of it itself, but that was highly inefficient and so it was removed.
 
-Such a hook could be implemented as follows. But I am not adding this to Magit because I do not want to commit to this particular implementation. This implementation is optimized to make it less in efficient. As a result it doesn't run the hook for every buffer that matches the above description, only for those "for which it makes sense". But your use case might require running it for all buffers.
+Such a hook could be implemented as follows. But I am not adding this to Magit because I do not want to commit to this particular implementation. This implementation is optimized to make it more efficient. As a result it doesn't run the hook for every buffer that matches the above description, only for those "for which it makes sense". But your use case might require running it for all buffers.
 
 ```lisp
 (defvar magit--modified-files nil)
@@ -45,7 +45,7 @@ Emacs' own Version Control package, also known as VC, displays something like `G
 
 The Magit FAQ has an [entry on the subject](https://github.com/magit/magit/blob/master/Documentation/magit.org#the-mode-line-information-isnt-always-up-to-date). If after reading that and the Info node it links to, you still want to ensure that the VC mode-line information is up-to-date and have also concluded that `(setq auto-revert-check-vc-info t)` is [too expensive](https://github.com/syl20bnr/spacemacs/issues/2172#issuecomment-162698272), then add the above code instead and also the below.
 
-This approach has the advantage that it doesn't create a constant load on the cpu. Instead you will likely get noticeable every time you run a Magit command. 
+This approach has the advantage that it doesn't create a constant load on the cpu. Instead you will likely get noticeable spike every time you run a Magit command. 
 
 ```lisp
 (add-hook 'magit-update-uncommitted-buffer-hook 'vc-find-file-hook)
