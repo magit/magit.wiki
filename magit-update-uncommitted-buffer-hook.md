@@ -57,7 +57,7 @@ Or if you use Emacs >= `25.1`, then use:
 (add-hook 'magit-update-uncommitted-buffer-hook 'vc-refresh-state)
 ```
 
-Or you could use an alternative trimmed down implementation I wrote some time back:
+Or you could use an alternative trimmed down implementation I wrote some time ago:
 
 ```lisp
 (defun magit-refresh-vc-mode-line ()
