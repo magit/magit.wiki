@@ -37,7 +37,7 @@ and/or that does so now."
 
 This is the implementation I arrived at when asked to provide such a hook for the benefit of `diff-hl`. In [this comment](https://github.com/magit/magit/pull/2530#issuecomment-177052830) on [#2530](https://github.com/magit/magit/pull/2530) I communicate my decision to not include this in Magit. An earlier implementation was discussed in [#2523](https://github.com/magit/magit/pull/2523). The discussion started in [#2491](https://github.com/magit/magit/pull/2491).
 
-If you need such a hook, then you can copy the above implementation to your init file. You are doing so at your own risk, this will impact performance if there are many buffer (including buffers belonging to other repositories) and/or files.
+If you need such a hook, then you can copy the above implementation to your init file. You are doing so at your own risk. This will impact performance if there are many buffers (including buffers belonging to other repositories) and/or files tracked in the current repository.
 
 ## Updating VC's mode-line information
 
