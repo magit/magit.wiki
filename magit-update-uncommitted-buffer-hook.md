@@ -45,7 +45,7 @@ Emacs' own Version Control package, also known as VC, displays something like `G
 
 The Magit FAQ has an [entry on the subject](https://github.com/magit/magit/blob/master/Documentation/magit.org#the-mode-line-information-isnt-always-up-to-date). If after reading that and the Info node it links to, you still want to ensure that the VC mode-line information is up-to-date and have also concluded that `(setq auto-revert-check-vc-info t)` is [too expensive](https://github.com/syl20bnr/spacemacs/issues/2172#issuecomment-162698272), then add the above code instead and also the below.
 
-This approach has the advantage that it doesn't create a constant load on the cpu. Instead you will likely get noticeable spike every time you run a Magit command. 
+This approach has the advantage that it doesn't create a constant load on the cpu. Instead you will likely get a noticeable spike every time you run a Magit command. 
 
 ```lisp
 (add-hook 'magit-update-uncommitted-buffer-hook 'vc-find-file-hook)
