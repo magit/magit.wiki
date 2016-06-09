@@ -80,11 +80,11 @@ Proposed in https://github.com/magit/magit/issues/2141.
 Proposed in https://github.com/magit/magit/pull/2233.
 
 ### `magit-branch-popup`
-#### add argument `--orphan`
+#### add command `magit-branch-orphan`
 
 ```lisp
-(magit-define-popup-switch 'magit-branch-popup
-  ?o "Create an orphan branch" "--orphan")
+(magit-define-popup-action 'magit-branch-popup
+  ?o "Checkout new orphan branch" 'magit-branch-orphan)
 ```
 
 Proposed in https://github.com/magit/magit/pull/2030.
