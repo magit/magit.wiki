@@ -5,16 +5,7 @@
 
 <!-- Tip: copy the above table into org-mode for editing -->
 
-As a reminder, these magit-core keys are also taken!
-
-```elisp
-(defun usable-p (new-key)
-  (not (memq new-key
-             (list ?A ?b ?B ?c ?d ?D ?e ?E ?f ?F
-                   ?l ?L ?m ?M ?o ?O ?P ?r ?t ?T
-                   ?V ?w ?W ?X ?y ?z ?! ?a ?s ?u
-                   ?v ?S ?U ?k))))
-```
+As a reminder, please don't override the default bindings, either.
 
 [repo-annex]: https://github.com/magit/magit-annex
 [repo-magithub]: https://github.com/vermiculus/magithub
