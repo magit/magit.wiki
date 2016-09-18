@@ -7,12 +7,14 @@
 
 As a reminder, these magit-core keys are also taken!
 
-    (memq my-new-key 
-      '(?A ?b ?B ?c ?d ?D ?e ?E ?f ?F ?l ?L
-        ?m ?M ?o ?O ?P ?r ?t ?T ?V ?w ?W ?X
-        ?y ?z ?! ?a ?s ?u ?v ?S ?U ?k))
+```elisp
+(defun usable-p (new-key)
+  (not (memq new-key
+             (list ?A ?b ?B ?c ?d ?D ?e ?E ?f ?F
+                   ?l ?L ?m ?M ?o ?O ?P ?r ?t ?T
+                   ?V ?w ?W ?X ?y ?z ?! ?a ?s ?u
+                   ?v ?S ?U ?k))))
+```
 
 [repo-annex]: https://github.com/magit/magit-annex
-[issues-annex]: https://github.com/magit/magit-annex/issues
 [repo-magithub]: https://github.com/vermiculus/magithub
-[issues-magithub]: https://github.com/vermiculus/magithub/issues
