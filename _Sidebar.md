@@ -22,3 +22,8 @@
 * [[History Manipulation|History Manipulation]]
 * [[Tips and Tricks|Tips and Tricks]]
 * [[Additional proposed infix arguments and suffix commands|Additional proposed infix arguments and suffix commands]]
+
+***
+## Plugins
+
+* [[Dispatch Key Registry|Plugin Dispatch Key Registry]]
