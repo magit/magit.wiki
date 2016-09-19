@@ -3,6 +3,7 @@
 | `@` | `magit-annex` | [GitHub][repo-annex]    |       2016-09-18 |
 | `/` | `magit-stgit` | [GitHub][repo-stgit]    |       2016-09-18 |
 | `T` | `magit-topgit`| [GitHub][repo-topgit]   |       2016-09-18 | `magit-notes-popup` |
+| `#` | `magit-gh-pulls`|[GitHub][repo-magit=gh-pulls]| 2016-09-18 |
 | `H` | `magithub`    | [GitHub][repo-magithub] |       2016-09-18 |
 
 <!-- Tip: copy the above table into org-mode for editing -->
@@ -25,3 +26,4 @@ Symbol Availablity
 [repo-stgit]: https://github.com/magit/magit-stgit
 [repo-topgit]: https://github.com/magit/magit-topgit
 [repo-magithub]: https://github.com/vermiculus/magithub
+[repo-magit-gh-pulls]: https://github.com/sigma/magit-gh-pulls
