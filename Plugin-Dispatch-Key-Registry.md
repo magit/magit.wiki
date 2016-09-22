@@ -8,7 +8,7 @@
 
 <!-- Tip: copy the above table into org-mode for editing -->
 
-As a reminder, please don't override the default bindings, either.  The `free-keys` package provides a homonymous command to display available bindings in the current buffer.  Using an up-to-date Magit, use that list (in union with the registry above) as an authoritative source for bindings that have been taken.  What follows below exists merely as a convenience.
+As a reminder, please don't override the default bindings, either.
 
 ## Used Keys
 
