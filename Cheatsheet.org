@@ -1,4 +1,4 @@
-This is for the ~2.1.0~ release, and not complete yet.
+You might also be interested in the [Magit Reference Card](https://magit.vc/manual/magit-refcard.pdf) (pdf).
 
 * Section commands
 
