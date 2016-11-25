@@ -1,10 +1,10 @@
-| Key | Plugin        | Repository              | First registered | Overrides? |
-|-----|---------------|-------------------------|------------------|------------|
-| `@` | `magit-annex` | [GitHub][repo-annex]    |       2016-09-18 |
-| `/` | `magit-stgit` | [GitHub][repo-stgit]    |       2016-09-18 |
-| `T` | `magit-topgit`| [GitHub][repo-topgit]   |       2016-09-18 | `magit-notes-popup` |
-| `#` | `magit-gh-pulls`|[GitHub][repo-magit-gh-pulls]| 2016-09-18 |
-| `H` | `magithub`    | [GitHub][repo-magithub] |       2016-09-18 |
+| Key | Plugin           | Repository                    | First registered | Overrides?          |
+|-----+------------------+-------------------------------+------------------+---------------------|
+| `@` | `magit-annex`    | [GitHub][repo-annex]          |       2016-09-18 |                     |
+| `/` | `magit-stgit`    | [GitHub][repo-stgit]          |       2016-09-18 |                     |
+| `T` | `magit-topgit`   | [GitHub][repo-topgit]         |       2016-09-18 | `magit-notes-popup` |
+| `#` | `magit-gh-pulls` | [GitHub][repo-magit-gh-pulls] |       2016-09-18 |                     |
+| `H` | `magithub`       | [GitHub][repo-magithub]       |       2016-09-18 |                     |
 
 <!-- Tip: copy the above table into org-mode for editing -->
 
