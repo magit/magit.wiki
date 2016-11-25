@@ -1,6 +1,18 @@
 This page is dedicated to tips n' tricks. Feel free to add you own.
 
-### A random selection of new features in v2.x
+## Key bindings that changed in v2.x
+
+This table shows the main changes to the default key bindings.
+
+What                 | Before                | After
+---------------------|-----------------------|----------------------
+Branch manager       | <kbd>b v</kbd>        | <kbd>y</kbd>
+Remote manager       | <kbd>M v</kbd>        | <kbd>M</kbd>
+Complete log         | <kbd>l -al l</kbd>    | <kbd>l -a l</kbd>
+Cycle section levels | (none)                | <kbd>C-Tab</kbd>
+Interactive Rebase   | <kbd>E</kbd>          | <kbd>r e</kbd>
+
+## A random selection of new features in v2.x
 
 * commit
   * <kbd>c F</kbd> instant fixup
@@ -15,30 +27,12 @@ This page is dedicated to tips n' tricks. Feel free to add you own.
 * branches
   * The branch manager ("show refs") <kbd>y</kbd> shows how many commits each branch differs by
 
-## Features you might have missed
+## Miscellaneous
 
 ### Ignoring whitespace changes in status diffs
-<kbd>D -b g</kbd> 
-Toggles the `--ignore-space-change` switch in the  `magit-diff-refresh-popup`.
 
-### Compatibility table
-
-This table shows the main changes to the default key bindings.
-
-What                 | Before                | After
----------------------|-----------------------|----------------------
-Branch manager       | <kbd>b v</kbd>        | <kbd>y</kbd>
-Remote manager       | <kbd>M v</kbd>        | <kbd>M</kbd>
-Complete log         | <kbd>l -al l</kbd>    | <kbd>l -a l</kbd>
-Cycle section levels | (none)                | <kbd>C-Tab</kbd>
-Interactive Rebase   | <kbd>E</kbd>          | <kbd>r e</kbd>
-
-### History manipulation workflows
-
-See [History Manipulation](https://github.com/magit/magit/wiki/History-Manipulation).
-See [How to "Rewrite" in Magit 2.x](https://github.com/magit/magit/wiki/How-to-%22Rewrite%22-in-Magit-2.x)
-
-## Useful code snippets
+<kbd>D -b g</kbd> toggles the `--ignore-space-change` switch in the
+`magit-diff-refresh-popup`.
 
 ### Jump to status buffer while using ido to open a file
 
@@ -47,7 +41,26 @@ completing a file name (using `C-d`) you can also instead bring up the
 appropriate Magit status buffer.  This does require some setup, see
 `ido-enter-magit-status`'s doc-string.
 
+## Performance hints
+
+Also see the performance hints [in the manual](http://magit.vc/manual/magit/Performance.html).
+
+### Performance with virtualbox-mounted directories is bad
+
+According to [#2108](https://github.com/magit/magit/issues/2108) Git
+has the same issue and using ext2 helps.## Workflow tips
+
+### History manipulation workflows
+
+See [History Manipulation](https://github.com/magit/magit/wiki/History-Manipulation).
+See [How to "Rewrite" in Magit 2.x](https://github.com/magit/magit/wiki/How-to-%22Rewrite%22-in-Magit-2.x)
+
+## Useful code snippets
+
 ### Show staged and unstaged changes, but nothing else
+
+To get a buffer with just the staged and unstaged changes, but not all
+the other things displayed in the status buffer, use this:
 
 ```lisp
 (define-derived-mode magit-staging-mode magit-status-mode "Magit staging"
@@ -68,9 +81,15 @@ Also see https://github.com/magit/magit/issues/2219.
 
 ### Ask for confirmation before pushing to origin/master
 
-The convenient keybindings for magit actions can make it awfully easy to unintentionally do something bad that you would never do if you had to type out the git commands, and pushing to upstream -- typically `origin/master` -- isn't always easy to recover from.
+The convenient keybindings for magit actions can make it awfully easy
+to unintentionally do something bad that you would never do if you had
+to type out the git commands, and pushing to upstream -- typically
+`origin/master` -- isn't always easy to recover from.
 
-The following advice adds a `yes-or-no-p` query to the `magit-push-current-to-upstream` command (i.e. the `P u` binding). If you generally want to push to your push remote, and only occasionally want to push to upstream, you may find this a convenient safety net.
+The following advice adds a `yes-or-no-p` query to the
+`magit-push-current-to-upstream` command (i.e. the `P u` binding). If
+you generally want to push to your push remote, and only occasionally
+want to push to upstream, you may find this a convenient safety net.
 
 
 ```
@@ -98,11 +117,3 @@ Advice to `magit-push-current-to-upstream' triggers this query."
 (ad-activate 'magit-push-current-to-upstream)
 (ad-activate 'magit-git-push)
 ```
-
-## Performance hints
-
-Also see the performance hints [in the manual](http://magit.vc/manual/magit/Performance.html).
-
-### Performance with virtualbox-mounted directories is bad
-
-According to [#2108](https://github.com/magit/magit/issues/2108) Git has the same issue and using ext2 helps.
