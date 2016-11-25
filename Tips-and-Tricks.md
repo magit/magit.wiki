@@ -99,31 +99,6 @@ Advice to `magit-push-current-to-upstream' triggers this query."
 (ad-activate 'magit-git-push)
 ```
 
-### Prevent accidental checkouts from the branch/ref manager
-
-I kept on typing `RET` in the ref manager buffer, expecting to view the HEAD commit of the branch in question, and finding that I'd checked it out instead, which is quite time-consuming to do (and then revert) when you have a large repository + old refs + many tracked buffers visited.
-
-One option is to make `RET` actually show the commit for that reference:
-
-```
-(define-key magit-branch-section-map "\r" 'magit-show-commit)
-(define-key magit-tag-section-map "\r" 'magit-show-commit)
-```
-
-Another option is to make magit ask for confirmation before performing a checkout:
-
-```
-(defadvice magit-visit-ref (around my-protect-accidental-checkout)
-  "Protect against expensive accidental checkout of a reference."
-  (if (derived-mode-p 'magit-refs-mode)
-      (if (y-or-n-p "Checkout reference? ")
-          ad-do-it
-        (message "Aborted."))
-    ad-do-it))
-
-(ad-activate 'magit-visit-ref)
-```
-
 ## Performance hints
 
 Also see the performance hints [in the manual](http://magit.vc/manual/magit/Performance.html).
