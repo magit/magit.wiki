@@ -1,5 +1,5 @@
 | Key | Plugin           | Repository                    | First registered | Overrides?          |
-|-----+------------------+-------------------------------+------------------+---------------------|
+|-----|------------------|-------------------------------|------------------|---------------------|
 | `@` | `magit-annex`    | [GitHub][repo-annex]          |       2016-09-18 |                     |
 | `/` | `magit-stgit`    | [GitHub][repo-stgit]          |       2016-09-18 |                     |
 | `T` | `magit-topgit`   | [GitHub][repo-topgit]         |       2016-09-18 | `magit-notes-popup` |
