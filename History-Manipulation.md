@@ -91,9 +91,7 @@ before.
 *(a) Move change after original commit.*
 
 * Show the commit in the revision buffer.
-* Move to the change in question and use `v` to reverse it.
-* Back in the status buffer, stage the result `s`/`S`.
-* Move to the staged change and reverse it again, again using `v`.
+* Move to the change in question and use `u` to reverse it in the index only (requires `magit-unstage-committed` to be non-nil, the default)
 
 At this point the index contains the reversal and the working tree
 the reversal of the reversal. If you unstage the staged changes you
@@ -120,7 +118,7 @@ brute-force variant actually works pretty well here, so let's do that.
 
 
 If you don't notice your mistake until a few commits later, then you
-have to use interactive rebase.  The most generic variant is `e e`
+have to use interactive rebase.  The most generic variant is `r i`
 which start by showing the recent commits in a buffer.  One can then
 set the actions for each commit individually.  This also allows
 reordering commits etc.  But we only want to modify a single commit,
@@ -128,7 +126,7 @@ so we use the "edit single commit" variant.
 
 * Move to the commit which has to be split, most conveniently in the
   "Unpushed commits" section.
-* Initiate the edit `e s`.
+* Initiate the edit `r m`.
 * The commit in question is now the `HEAD` commit.
 * Manipulate it as above.
 * When done, continue with `r r`, i.e. replay the commits "between
@@ -158,7 +156,7 @@ title of this section, is something that is not worth worrying about.
 This is a variant of (b) above, the goal is to do the same without
 reverting `x`.
 
-* Initiate an edit `e s` of "the commit (C-1) before the commit we
+* Initiate an edit `r m` of "the commit (C-1) before the commit we
   actually want to edit (C)".
 * C-1 is now the `HEAD`, it's already applied.  C is the first commit
   that is not yet applied.
