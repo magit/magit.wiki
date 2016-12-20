@@ -117,3 +117,28 @@ Advice to `magit-push-current-to-upstream' triggers this query."
 (ad-activate 'magit-push-current-to-upstream)
 (ad-activate 'magit-git-push)
 ```
+
+### Cycle margin visibility
+
+```lisp
+(defun magit-cycle-margin ()
+  "Cycle visibility of the Magit margin.
+
+,-> show with details --> show no details -- hide -.
+`--------------------------------------------------'"
+  (interactive)
+  (if (not (magit-margin-option))
+      (user-error "Magit margin isn't supported in this buffer")
+    (pcase (list (nth 0 magit-buffer-margin)
+                 (and (nth 3 magit-buffer-margin) t))
+      (`(t t)
+       (setf (nth 3 magit-buffer-margin) nil)
+       (magit-set-buffer-margin nil t))
+      (`(t nil)
+       (setf (nth 0 magit-buffer-margin) nil)
+       (magit-set-buffer-margin))
+      (`(nil ,_)
+       (setf (nth 0 magit-buffer-margin) t)
+       (setf (nth 3 magit-buffer-margin) t)
+       (magit-set-buffer-margin nil t)))))
+```
