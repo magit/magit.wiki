@@ -211,9 +211,9 @@ Cons:
 
 - Check that your remote is using an SSH url.
 
-- Check that `(getenv "SSH_GIT")` returns the full path to `plink.exe`, so you should get something like `plink: Release 0.64` when evaluating the code below:
+- Check that `(getenv "GIT_SSH")` returns the full path to `plink.exe`, so you should get something like `plink: Release 0.64` when evaluating the code below:
 ```elisp
-(shell-command-to-string (concat (getenv "SSH_GIT") " -V"))
+(shell-command-to-string (concat (getenv "GIT_SSH") " -V"))
 ```
 
 - Check the output from running `plink <user>@<hostname>` from cmd.exe.
