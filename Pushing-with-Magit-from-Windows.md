@@ -186,7 +186,7 @@ an icon in the system tray.
 
 1. Download plink.exe, pagent.exe, and puttygen.exe from
 https://www.chiark.greenend.org.uk/~sgtatham/putty/download.html.
-2. Set the `GIT_SSH` variable to the full path of plink.exe.
+2. Set the `GIT_SSH` variable to the full path of plink.exe. On a Windows 10 system configured with MSys2 for Bash usage, `/C/Program\\ Files\\ \\(x86\\)/PuTTY/plink.exe` worked with the eLisp expression below. 
 3. Generate (or import an existing OpenSSH) private key using puttygen.exe.
 4. Install the public key on the remote (as for OpenSSH the exact
 procedure here depends on the server).
