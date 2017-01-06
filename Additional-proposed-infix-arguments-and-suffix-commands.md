@@ -88,3 +88,13 @@ Proposed in https://github.com/magit/magit/pull/2233.
 ```
 
 Proposed in https://github.com/magit/magit/pull/2030.
+
+### `magit-push-popup`
+#### add argument --follow-tags
+
+```lisp
+(magit-define-popup-switch 'magit-push-popup
+  ?t "Follow tags" "--follow-tags")
+```
+
+Proposed in https://github.com/magit/magit/pull/2919.
