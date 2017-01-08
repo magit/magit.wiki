@@ -1,32 +1,5 @@
 This page is dedicated to tips n' tricks. Feel free to add you own.
 
-## Key bindings that changed in v2.x
-
-This table shows the main changes to the default key bindings.
-
-What                 | Before                | After
----------------------|-----------------------|----------------------
-Branch manager       | <kbd>b v</kbd>        | <kbd>y</kbd>
-Remote manager       | <kbd>M v</kbd>        | <kbd>M</kbd>
-Complete log         | <kbd>l -al l</kbd>    | <kbd>l -a l</kbd>
-Cycle section levels | (none)                | <kbd>C-Tab</kbd>
-Interactive Rebase   | <kbd>E</kbd>          | <kbd>r e</kbd>
-
-## A random selection of new features in v2.x
-
-* commit
-  * <kbd>c F</kbd> instant fixup
-  * <kbd>c S</kbd> instant squash
-  * Committing splits the window to show both the commit message and the relevant diff
- 
-* rebase
-  * <kbd>r w</kbd> instantly reword old commit
-  * <kbd>r s</kbd> instantly edit old commit
-  * TRAMP support
-  
-* branches
-  * The branch manager ("show refs") <kbd>y</kbd> shows how many commits each branch differs by
-
 ## Miscellaneous
 
 ### Ignoring whitespace changes in status diffs
