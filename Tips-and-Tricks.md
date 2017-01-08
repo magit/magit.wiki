@@ -21,7 +21,9 @@ Also see the performance hints [in the manual](http://magit.vc/manual/magit/Perf
 ### Performance with virtualbox-mounted directories is bad
 
 According to [#2108](https://github.com/magit/magit/issues/2108) Git
-has the same issue and using ext2 helps.## Workflow tips
+has the same issue and using ext2 helps
+
+## Workflow tips
 
 ### History manipulation workflows
 
