@@ -7,7 +7,7 @@ The [Rewrite](https://magit.vc/manual/1.4/Magit/Rewriting.html#Rewriting) featur
 
 ### Sounds great, so what happened?
 
-"Rewrite" was removed from v2.x (See [#966](https://github.com/Magit/Magit/issues/2330)) as part of a large scale rewrite of Magit and replaced by enhanced facilities in wat became Magit v2.x. In general "Rewrite" has been subsumed into "Rebase Interactive" but in many cases you can now simply use the new commands added
+"Rewrite" was removed from v2.x (See [#966](https://github.com/Magit/Magit/issues/2330)) as part of a large scale rewrite of Magit and replaced by enhanced facilities in what became Magit v2.x. In general "Rewrite" has been subsumed into "Rebase Interactive" but in many cases you can now simply use the new commands added
 to the "Rebase" popup (Reword, Extend, Instant/Fixup etc') directly, without resorting to rewrite.
 
 ### `git rebase -i`? I use that all the time...
