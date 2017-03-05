@@ -28,6 +28,25 @@ The commented line would add the flag to the list of default arguments; you can 
 
 Proposed only here.
 
+#### add arguments `--since` and `--until`
+
+This prompts for dates to filter the log using [`org-read-date`](http://doc.endlessparentheses.com/Fun/org-read-date.html) calendar support.
+
+```emacs-lisp
+(autoload 'org-read-date "org")
+
+(defun magit-org-read-date (prompt &optional _default)
+  (org-read-date 'with-time nil nil prompt))
+
+(magit-define-popup-option 'magit-log-popup
+  ?s "Since date" "--since=" #'magit-org-read-date)
+
+(magit-define-popup-option 'magit-log-popup
+  ?u "Until date" "--until=" #'magit-org-read-date)
+```
+
+Proposed only here.
+
 #### add argument `--first-parent`
 
 ```lisp
