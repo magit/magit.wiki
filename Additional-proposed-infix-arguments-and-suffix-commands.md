@@ -4,6 +4,8 @@ How that is done is described in the [Magit-Popup manual](https://magit.vc/manua
 
 When a suggestion is rejected, then the user is usually encouraged to add an entry here. These entries serve as examples and you might even discover a suggested binding that you like but didn't think of yourself.
 
+Eventually this should become easier, see [#2957](https://github.com/magit/magit/issues/2957) and [#2993](https://github.com/magit/magit/issues/2993).
+
 ### `magit-log-popup`
 #### add argument `--no-merges`
 
