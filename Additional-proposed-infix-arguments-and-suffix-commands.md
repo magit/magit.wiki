@@ -100,6 +100,15 @@ Proposed in https://github.com/magit/magit/issues/2141.
 
 Proposed in https://github.com/magit/magit/pull/2233.
 
+#### add argument `--ignore-all-space`
+
+```lisp
+(magit-define-popup-switch 'magit-patch-popup ?w
+  "Ignore all whitespace" "--ignore-all-space")
+```
+
+Proposed in https://github.com/magit/magit/issues/3304
+
 ### `magit-branch-popup`
 #### add command `magit-branch-orphan`
 
