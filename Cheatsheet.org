@@ -87,7 +87,7 @@ themselves.
 | ~!~     | run git or gui tool  |
 
 - (1) Actually ~y~ is bound to a popup/prefix command, but it is one of
-  the few popups which default to a suffix command and therefor has to
+  the few popups which default to a suffix command and therefore has to
   be called with a prefix argument to actually show the popup buffer.
 
 * Applying changes
