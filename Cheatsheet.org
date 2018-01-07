@@ -104,7 +104,7 @@ themselves.
 
 - (1) Actually this asks for a commit to reset the index too.  If you
   just press ~RET~, then what this equivalent to unstaging everything.
-  If that is to confusing then just bind this key to ~magit-unstage-all~.
+  If that is too confusing then just bind this key to ~magit-unstage-all~.
 
 * Diffing
 
