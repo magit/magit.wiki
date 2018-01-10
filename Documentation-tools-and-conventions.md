@@ -9,6 +9,9 @@ The source file for the Magit manual is `magit.org` (located in
 
 Between those files you should only ever edit `magit.org` by hand.
 
+Note that these instructions also apply to the manuals of some of
+my other packages.
+
 ## Org export and `ox-texinfo+`
 
 `magit.org` is exported to `magit.texi` using Org mode's export
