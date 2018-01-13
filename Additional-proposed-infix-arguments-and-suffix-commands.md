@@ -91,15 +91,6 @@ Proposed in https://github.com/magit/magit/issues/2307.
 Proposed in https://github.com/magit/magit/issues/2141.
 
 ### `magit-patch-popup`
-#### add argument `--cover-letter`
-
-```lisp
-(magit-define-popup-switch 'magit-patch-popup
-  ?c "Generate cover letter" "--cover-letter")
-```
-
-Proposed in https://github.com/magit/magit/pull/2233.
-
 #### add argument `--ignore-all-space`
 
 ```lisp
