@@ -37,7 +37,7 @@ to use the latest Org release as well as `ox-texinfo+`.
 ## Tracking version strings
 
 In the age of Git we are not supposed to commit version identifiers.
-I strongly agree with that in principal, but unfortunately in this
+I strongly agree with that in principle, but unfortunately in this
 case reality forces us to do it anyway.  And while that is unfortunate
 it also isn't as terrible as some purist might make you believe.
 
