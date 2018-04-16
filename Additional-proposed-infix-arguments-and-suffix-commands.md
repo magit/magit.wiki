@@ -119,3 +119,12 @@ Proposed in https://github.com/magit/magit/pull/2030.
 ```
 
 Proposed in https://github.com/magit/magit/pull/2919.
+
+
+### `magit-rebase-popup`
+#### Add `gpg-sign` to rebase
+
+```lisp
+(magit-define-popup-option 'magit-rebase-popup
+  ?S "Sign using gpg" "--gpg-sign=" magit-read-gpg-secret-key)
+```
