@@ -8,7 +8,7 @@ Press <kbd>b c</kbd> to create and checkout a new feature branch.  Then make cha
 
 If you have already created commits before creating and checking out a feature branch, either because you forgot to or on purpose, then press <kbd>b s</kbd> to spin-off a new feature branch.
 
-This command creates and checks out a new branch starting at and tracking the current branch (in our case `master`).  That branch in turn is reset to the last commit it shares with its upstream.  It is a bit complicated than that and if you want to learn more, then please [consult the manual](https://magit.vc/manual/magit/The-Branch-Popup.html), but basically it turns this situation:
+This command creates and checks out a new branch starting at and tracking the current branch (in our case `master`).  That branch in turn is reset to the last commit it shares with its upstream.  It is a bit more complicated than that and if you want to learn more, then please [consult the manual](https://magit.vc/manual/magit/The-Branch-Popup.html), but basically it turns this situation:
 
 ```
 [HEAD -> master] Improve new feature
