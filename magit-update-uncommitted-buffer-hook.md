@@ -48,12 +48,6 @@ The Magit FAQ has an [entry on the subject](https://github.com/magit/magit/blob/
 This approach has the advantage that it doesn't create a constant load on the cpu. Instead you will likely get a noticeable spike every time you run a Magit command. 
 
 ```lisp
-(add-hook 'magit-update-uncommitted-buffer-hook 'vc-find-file-hook)
-```
-
-Or if you use Emacs >= `25.1`, then use:
-
-```lisp
 (add-hook 'magit-update-uncommitted-buffer-hook 'vc-refresh-state)
 ```
 
