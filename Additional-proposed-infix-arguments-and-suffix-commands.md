@@ -128,3 +128,19 @@ Proposed in https://github.com/magit/magit/pull/2919.
 (magit-define-popup-option 'magit-rebase-popup
   ?S "Sign using gpg" "--gpg-sign=" magit-read-gpg-secret-key)
 ```
+
+### `magit-file-popup`
+
+A few commands that operate on a single file exists, that are not
+bound anywhere.  You might want to add them to `magit-file-popup`.
+
+```lisp
+(magit-define-popup-action 'magit-file-popup
+  ?R "Rename file" 'magit-file-rename)
+(magit-define-popup-action 'magit-file-popup
+  ?K "Delete file" 'magit-file-delete)
+(magit-define-popup-action 'magit-file-popup
+  ?U "Untrack file" 'magit-file-untrack)
+(magit-define-popup-action 'magit-file-popup
+  ?C "Checkout file" 'magit-file-checkout)
+```
