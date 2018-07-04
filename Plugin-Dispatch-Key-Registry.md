@@ -22,7 +22,7 @@ Notes: `C` is only used in `magit-file-section-map` and `magit-hunk-section-map`
 
 ## Symbol Availability
 
-    ` % * ( ) { } [ ] _ | \ " ' ; , .
+    ` * ( ) { } [ ] _ | \ " ' ; , .
 
 [repo-annex]: https://github.com/magit/magit-annex
 [repo-stgit]: https://github.com/magit/magit-stgit
