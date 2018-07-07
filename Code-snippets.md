@@ -1,3 +1,5 @@
+## `magit-update-uncommitted-buffer-hook`
+
 Magit no longer provides a hook that is run in each buffer that visits a file that is being tracked in the current repository whenever it refreshes the current Magit buffer. It used to provide such a hook and made use of it itself, but that was highly inefficient and so it was removed.
 
 Such a hook could be implemented as follows. But I am not adding this to Magit because I do not want to commit to this particular implementation. This implementation is optimized to make it more efficient. As a result it doesn't run the hook for every buffer that matches the above description, only for those "for which it makes sense". But your use case might require running it for all buffers.
