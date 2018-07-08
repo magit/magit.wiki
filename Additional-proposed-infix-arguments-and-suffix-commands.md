@@ -122,12 +122,17 @@ Proposed in https://github.com/magit/magit/pull/2919.
 
 
 ### `magit-rebase-popup`
-#### Add `gpg-sign` to rebase
+#### add argument `--gpg-sign=`
 
 ```lisp
 (magit-define-popup-option 'magit-rebase-popup
   ?S "Sign using gpg" "--gpg-sign=" magit-read-gpg-secret-key)
 ```
+
+Note: this is available by default in `magit-commit-popup`. `--gpg-sign` can also be added to merge, pull, am, and cherry-pick.
+
+Proposed in https://github.com/magit/magit/pull/3509.
+
 
 ### `magit-file-popup`
 
