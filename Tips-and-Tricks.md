@@ -117,3 +117,15 @@ Advice to `magit-push-current-to-upstream' triggers this query."
        (setf (nth 3 magit-buffer-margin) t)
        (magit-set-buffer-margin nil t)))))
 ```
+### Automatically displaying the process buffer
+
+Sometimes it can be desirable to monitor the precise Git commands, that are executed as a result of Magit operations, such as staging and unstaging, fetching, merging, etc.  This can be easily done by displaying the process buffer, using the associated key (<kbd>$</kbd> by default) in any Magit buffer, but if monitoring of all commands is desired, the following advice will auto-display the process buffer, whenever it's updated.  (As it is, it will avoid focusing the auto-displayed buffer, thus stealing the focus from whatever buffer originated the command, but this can easily be changed, if necessary).
+
+```lisp
+(defun auto-display-magit-process-buffer (&rest args)
+  "Automatically display the process buffer when it is updated."
+  (let ((magit-display-buffer-noselect t))
+    (magit-process-buffer)))
+
+(advice-add 'magit-process-insert-section :before #'auto-display-magit-process-buffer)
+```
