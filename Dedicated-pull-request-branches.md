@@ -1,4 +1,6 @@
-Magit's [`PULL_REQUEST_TEMPLATE`](https://github.com/magit/magit/blob/master/.github/PULL_REQUEST_TEMPLATE), which is shown when you create a new pull-request, links to this page.  This page provides instructions on how to quickly create a dedicated branch before creating a pull-request and why we ask you to do so.  Feel free to link here from the `PULL_REQUEST_TEMPLATE` of your own repositories.
+This page provides instructions on how to quickly create a dedicated branch before creating a pull-request and why we ask you to do so.
+
+Magit's [`PULL_REQUEST_TEMPLATE`](https://github.com/magit/magit/blob/master/.github/PULL_REQUEST_TEMPLATE), which is shown when you create a new pull-request, links to this page.  Feel free to link here from the `PULL_REQUEST_TEMPLATE` of your own repositories.
 
 # Creating a feature branch upfront using Magit
 
