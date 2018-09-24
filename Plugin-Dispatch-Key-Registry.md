@@ -5,7 +5,7 @@
 | `T` | `magit-topgit`   | [GitHub][repo-topgit]         |       2016-09-18 | `magit-notes-popup` |
 | `#` | `magit-gh-pulls` | [GitHub][repo-magit-gh-pulls] |       2016-09-18 |                     |
 | `H` | `magithub`       | [GitHub][repo-magithub]       |       2016-09-18 |                     |
-| `*` | `forge`          | [Github][repo-forge]          |       2018-09-24 ]                     |
+| `*` | `forge`          | [Github][repo-forge]          |       2018-09-24 |                     |
 
 <!-- Tip: copy the above table into org-mode for editing -->
 
