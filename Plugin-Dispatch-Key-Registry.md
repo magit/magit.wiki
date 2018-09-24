@@ -5,6 +5,7 @@
 | `T` | `magit-topgit`   | [GitHub][repo-topgit]         |       2016-09-18 | `magit-notes-popup` |
 | `#` | `magit-gh-pulls` | [GitHub][repo-magit-gh-pulls] |       2016-09-18 |                     |
 | `H` | `magithub`       | [GitHub][repo-magithub]       |       2016-09-18 |                     |
+| `*` | `forge`          | [Github][repo-forge]          |       2018-09-24 ]                     |
 
 <!-- Tip: copy the above table into org-mode for editing -->
 
@@ -22,9 +23,10 @@ Notes: `C` is only used in `magit-file-section-map` and `magit-hunk-section-map`
 
 ## Symbol Availability
 
-    ` * ( ) { } [ ] _ | \ " ' ; , .
+    ` ( ) { } [ ] _ | \ " ' ; , .
 
 [repo-annex]: https://github.com/magit/magit-annex
+[repo-forge]: https://github.com/magit/forge
 [repo-stgit]: https://github.com/magit/magit-stgit
 [repo-topgit]: https://github.com/magit/magit-topgit
 [repo-magithub]: https://github.com/vermiculus/magithub
