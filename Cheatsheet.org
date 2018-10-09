@@ -111,8 +111,8 @@ themselves.
 These commands show diffs or manipulate the diff arguments used to
 generate the diffs in the current buffer.
 
-| Key | Description                                   |
-|-----+-----------------------------------------------|
+| Key   | Description                                   |
+|-------+-----------------------------------------------|
 | ~RET~ | (on commit) show commit                       |
 | ~RET~ | (on stash) show stash                         |
 | ~d~   | show diffing popup                            |
@@ -122,3 +122,48 @@ generate the diffs in the current buffer.
 | ~+~   | show more context lines                       |
 | ~-~   | show less context lines                       |
 | ~0~   | show default amount of context lines (three)  |
+
+* Rebasing
+
+The following commands can be used from the ~magit-rebase-popup~ which is activated using ~r~
+
+| Key   | Description                                   |
+|-------+-----------------------------------------------|
+| ~i~   | Start an interactive rebase sequence.         |
+| ~f~   | Combine squash and fixup commits with their intended targets. |
+| ~m~   | Edit a single older commit using rebase.      |
+| ~w~   | Reword a single older commit using rebase.    |
+| ~k~   | Remove a single older commit using rebase.    |
+
+Whilst performing a rebase the following editing sequences are available.
+
+| Key   | Description                                   |
+|-------+-----------------------------------------------|
+| ~C-c C-c~ | Finish the current editing session by returning with exit code 0. Git then uses the rebase instructions it finds in the file. |
+| ~C-c C-k~ |Cancel the current editing session by returning with exit code 1. Git then forgoes starting the rebase sequence. |
+| ~RET~   | Show the commit on the current line in another buffer and select that buffer. |
+| ~SPC~   | Show the commit on the current line in another buffer without selecting that buffer. If the revision buffer is already visible in another window of the current frame, then instead scroll that window up. |
+| ~DEL~   | Show the commit on the current line in another buffer without selecting that buffer. If the revision buffer is already visible in another window of the current frame, then instead scroll that window down. |
+| ~p~     | Move to previous line.                      |
+| ~n~     | Move to next line.                          |
+| ~M-p~   | Move the current commit (or command) up.    |
+| ~M-n~   | Move the current commit (or command) down.  |
+| ~r~     | Edit message of commit on current line.     |
+| ~e~     | Stop at the commit on the current line.     |
+| ~s~     | Meld commit on current line into previous commit, and edit message. |
+| ~f~     | Meld commit on current line into previous commit, discarding the current commit’s message. |
+| ~k~     | Kill the current action line.               |
+| ~c~     | Use commit on current line.                 |
+| ~x~     | Insert a shell command to be run after the proceeding commit. |
+| ~y~     | Read an arbitrary commit and insert it below current line. |
+| ~C-x u~ | Undo some previous changes. Like undo but works in read-only buffers. |
+
+If a rebase is already in progress then ~magit-rebase-popup~ offers the following commands.
+
+| Key   | Description                                   |
+|-------+-----------------------------------------------|
+| ~r~   | Restart the current rebasing operation.       |
+| ~s~   | Skip the current commit and restart the current rebase operation. |
+| ~e~   | Edit the todo list of the current rebase operation. |
+| ~a~   | Abort the current rebase operation, restoring the original branch. |
+
