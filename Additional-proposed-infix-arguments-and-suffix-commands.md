@@ -2,7 +2,7 @@ Sometimes a user suggests that some infix argument or suffix command be added to
 
 How that is done is described in the [Magit-Popup manual](https://magit.vc/manual/magit-popup) in the node [Customizing existing popups](https://magit.vc/manual/magit-popup/Customizing-Existing-Popups.html).
 
-**I have been made aware that this text is not worded strongly enough. So let my cut the pleasantries and boldly state that nearly all "please add `--foo`" requests will be rejected. If after reading this, you still feel that informing me about `--foo` is necessary, then state in you post that you have read this (otherwise I will assume you didn't) and why `--foo` is more important than the arguments suggested and rejected earlier.**
+**I have been made aware that this text is not worded strongly enough. So let my cut the pleasantries and boldly state that nearly all "please add `--foo`" requests will be rejected. If after reading this, you still feel that informing me about `--foo` is necessary, then state in your post that you have read this (otherwise I will assume you didn't) and why `--foo` is more important than the arguments suggested and rejected earlier.**
 
 ***Magit is going to switch to `magit-popup`'s successor `transient` very soon. Until that has happened all argument suggestions will be rejected.***
 
