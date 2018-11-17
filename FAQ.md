@@ -11,7 +11,9 @@ haven't been added to the manual yet.
 
 ----
 
-(none)
+### Unable to stage/apply individual hunks when connected from Windows to a remote machine using Tramp
+
+There appears a problem with `process-send-eof` in this scenario, as mentioned at the end of `tramp-tests.el`. I have contacted the Tramp maintainer about this. For now this unfortunately means that it just doesn't work and we cannot do anything about it. If you have more information, then please comment on https://github.com/magit/magit/issues/3624.
 
 ----
 
