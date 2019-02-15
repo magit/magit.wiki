@@ -1,3 +1,9 @@
+Transient has been released, making the below obsolete for the most part. I have added all of the below suggestions (or nearly all?) but on higher "levels". See https://magit.vc/manual/transient/Enabling-and-Disabling-Suffixes.html.
+
+I'll add more information / rework this later.
+
+----
+
 Sometimes a user suggests that some infix argument or suffix command be added to a popup and the maintainer decides otherwise, usually because he feels that would not serve all users well. In other case he might just want some time to consider the proposal, or would like to delay adding the argument or command, until some preparations are done. **But fear not, you can usually just add it yourself.**
 
 How that is done is described in the [Magit-Popup manual](https://magit.vc/manual/magit-popup) in the node [Customizing existing popups](https://magit.vc/manual/magit-popup/Customizing-Existing-Popups.html).
