@@ -15,7 +15,7 @@ Transient without having to understand all that.
 # You might not have to write any code
 
 It is possible that you can remove the code that implements your
-Magit-Popup customizations without having to replace it with and
+Magit-Popup customizations without having to replace it with any
 code that customizes Transient.
 
 This is likely the case if you got your customizations from
