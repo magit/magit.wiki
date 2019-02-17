@@ -8,7 +8,7 @@ The sections that are most relevant to what is being discussed here are
 * [Suffix Specifications](https://magit.vc/manual/transient/Suffix-Specifications.html)
 
 Suffix specifications are quite flexible, which results in the
-documentation being a bit complicated.  The below examples should it
+documentation being a bit complicated.  The below examples should make it
 possible for you to convert your customizations from Magit-Popup to
 Transient without having to understand all that.
 
