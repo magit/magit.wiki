@@ -1,20 +1,16 @@
 Transient has been released, making the below obsolete for the most part. I have added all of the below suggestions (or nearly all?) but on higher "levels". See https://magit.vc/manual/transient/Enabling-and-Disabling-Suffixes.html.
 
-I'll add more information / rework this later.
+Instructions on how to convert your existing customizations can be found [here](https://github.com/magit/magit/wiki/Converting-popup-modifications-to-transient-modifications).
 
 ----
 
-Sometimes a user suggests that some infix argument or suffix command be added to a popup and the maintainer decides otherwise, usually because he feels that would not serve all users well. In other case he might just want some time to consider the proposal, or would like to delay adding the argument or command, until some preparations are done. **But fear not, you can usually just add it yourself.**
+Suggestions for additional arguments and commands are welcome again.
 
-How that is done is described in the [Magit-Popup manual](https://magit.vc/manual/magit-popup) in the node [Customizing existing popups](https://magit.vc/manual/magit-popup/Customizing-Existing-Popups.html).
+~~Sometimes a user suggests that some infix argument or suffix command be added to a popup and the maintainer decides otherwise, usually because he feels that would not serve all users well. In other case he might just want some time to consider the proposal, or would like to delay adding the argument or command, until some preparations are done. **But fear not, you can usually just add it yourself.**~~
 
-**I have been made aware that this text is not worded strongly enough. So let my cut the pleasantries and boldly state that nearly all "please add `--foo`" requests will be rejected. If after reading this, you still feel that informing me about `--foo` is necessary, then state in your post that you have read this (otherwise I will assume you didn't) and why `--foo` is more important than the arguments suggested and rejected earlier.**
+~~Eventually this should become easier, see [#2957](https://github.com/magit/magit/issues/2957) and [#2993](https://github.com/magit/magit/issues/2993).~~
 
-***Magit is going to switch to `magit-popup`'s successor `transient` very soon. Until that has happened all argument suggestions will be rejected.***
-
-When a suggestion is rejected, then the user is usually encouraged to add an entry here. These entries serve as examples and you might even discover a suggested binding that you like but didn't think of yourself.
-
-Eventually this should become easier, see [#2957](https://github.com/magit/magit/issues/2957) and [#2993](https://github.com/magit/magit/issues/2993).
+**This information is obsolete! Magit uses Transient now, not Magit-Popup.**
 
 ### `magit-log-popup`
 #### add argument `--no-merges`
