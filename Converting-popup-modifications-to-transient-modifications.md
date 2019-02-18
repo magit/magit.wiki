@@ -92,7 +92,7 @@ should give you quite a few examples.
 
 ```emacs-lisp
 (transient-append-suffix 'magit-log "a"
-  '("w" "Wip" 'magit-wip-log-current))
+  '("w" "Wip" magit-wip-log-current))
 ```
 
 ## Adding a switch
