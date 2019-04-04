@@ -1,27 +1,3 @@
-# Magit no longer supports Emacs 24
-
-Magit `2.13` is the last feature release that support Emacs `24.4` and
-`24.5`.  Magit `2.13.n` bugfix releases will continue to support these
-versions, but the next feature release, Magit `2.90`, will not.
-
-Magit's `master` branch, which is used for development, also no longer
-supports Emacs `24`.  This is the branch from which the snapshot
-packages on Melpa are build.  If you cannot update to Emacs `25.3` (or
-better yet the recently released `26.1`) then you have to **pin**
-Magit to **Melpa-Stable**.
-
-Melpa-Stable is similar to Melpa, but instead of snapshot packages
-that use a timestamp as the version string, it is build from tagged
-releases.
-
-For version `2.13.0` we will use the tag `v2.13.0`.  For previous
-releases we used tags like `2.12.0` (without the `v` prefix).  And for
-some time `:regexp "^[0-9][.0-9]*$"` will be set in Magit's Melpa
-recipe in order to ignore version tags beginning with `v`.
-
-But this is a temporary kludge.  In about three months Melpa-Stable
-will also feature `v2.9n.n` releases and eventually `v3.0.0`.
-
 # Pinning Magit to Melpa-Stable
 
 To pin Magit and some related packages to Melpa-Stable, you have to do
