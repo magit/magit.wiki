@@ -68,10 +68,10 @@ want to push to upstream, you may find this a convenient safety net.
 
 
 ```
-;; Protect against accident pushes to upstream
+;; Protect against accidental pushes to upstream
 (defadvice magit-push-current-to-upstream
     (around my-protect-accidental-magit-push-current-to-upstream)
-  "Protect against accidental push to upstream.
+  "Protect against accidental pushes to upstream.
 
 Causes `magit-git-push' to ask the user for confirmation first."
   (let ((my-magit-ask-before-push t))
