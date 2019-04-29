@@ -132,7 +132,7 @@ Sometimes it can be desirable to monitor the precise Git commands, that are exec
 
 ### Handling self defined prompt
 
-Sometimes hooks for git have self defined prompt, not only yes-or-no, username, or password. Magit provides `magit-process-prompt-hook` to let user add the handler for the special prompt. Below is an example to handle the prompt like:
+Sometimes hooks for git have self defined prompt, not only yes-or-no, username, or password. Magit provides `magit-process-prompt-functions` to let user add the handler for the special prompt. Below is an example to handle the prompt like:
 
 > Below files need ...
 > ...
@@ -171,6 +171,6 @@ Sometimes hooks for git have self defined prompt, not only yes-or-no, username, 
     )
   )
 
-(add-hook 'magit-process-prompt-hook #'magit-process-apply-force-or-cancel-prompt-hook)
+(add-hook 'magit-process-prompt-functions #'magit-process-apply-force-or-cancel-prompt-hook)
 ```
 
