@@ -129,3 +129,48 @@ Sometimes it can be desirable to monitor the precise Git commands, that are exec
 
 (advice-add 'magit-process-insert-section :before #'auto-display-magit-process-buffer)
 ```
+
+### Handling self defined prompt
+
+Sometimes hooks for git have self defined prompt, not only yes-or-no, username, or password. Magit provides `magit-process-prompt-hook` to let user add the handler for the special prompt. Below is an example to handle the prompt like:
+
+> Below files need ...
+> ...
+> ... (a/f/c):
+
+```elisp
+(defun magit-process-apply-force-or-cancel-prompt-hook (proc str)
+  "Hook method to handle STR in magit process filter with PROC."
+  (when-let ((regex " [[(]\\([Aa]\\(?:pply\\)?\\)[/|]\\([Ff]\\(?:orce\\)?\\)[/|]\\([Cc]\\(?:ancel\\)?\\)[])] ?[?:] ?$")
+             (beg (string-match regex str))
+             (choices '(?a ?f ?c))
+             (resize-mini-windows t))
+    (process-send-string
+     proc
+     (downcase
+      (concat
+       (string (magit-process-kill-on-abort proc
+                 (let* ((prompt-str nil)
+                        (prompt-start-regex "Below files need")
+                        (prompt-beg (string-match prompt-start-regex str)))
+                   (if prompt-beg
+                       (setq prompt-str (substring str prompt-beg))
+                     (with-current-buffer (process-buffer proc)
+                       (save-excursion
+                         (goto-char (point-max))
+                         (search-backward prompt-start-regex)
+                         (setq prompt-str (concat (string-trim-right (buffer-substring (point) (point-max))) "\n" str))
+                         )
+                       )
+                     )
+                   (read-char-choice prompt-str choices t)
+                   )
+                 ) )
+       "\n"))
+     )
+    )
+  )
+
+(add-hook 'magit-process-prompt-hook #'magit-process-apply-force-or-cancel-prompt-hook)
+```
+
