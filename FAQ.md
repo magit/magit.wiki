@@ -17,6 +17,15 @@ There appears a problem with `process-send-eof` in this scenario, as mentioned a
 
 ----
 
+### Saving user settings in the new `transient` mode.
+
+In the older magit-popup mode, it was possible to save user settings (e.g. setting the gpg signing key for commits) by using `C-c C-c` in the magit-popup.  This would dismiss the popup, but save the settings as the defaults for future popups.
+
+When switching to `transient` mode, this functionality is now available via `C-x C-s` instead; the `C-x` prefix has other options as well in `transient` mode, which will be displayed when it is typed.  See https://magit.vc/manual/transient/Saving-Values.html#Saving-Values for more details.
+
+
+----
+
 You might also be interested in the following pages here on the wiki.
 They cover topics which many users need a little help with at first.
 
