@@ -124,7 +124,7 @@ should give you quite a few examples.
 
 ```emacs-lisp
 (transient-append-suffix 'magit-log "-A"
-  '("=s" "Since date" "--since="'magit-org-read-date))
+  '("=s" "Since date" "--since=" magit-org-read-date))
 ```
 
 Note that the bindings for options no longer have to begin with "=".
