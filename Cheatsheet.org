@@ -55,11 +55,7 @@ sections.
   
 * Prefix commands
 
-These commands show popup buffers listing infix arguments and suffix
-commands.  Note that you don't have to remember all these prefixes
-initially - use ~h~ to show a popup listing all these prefixes as well
-as many (but not all) of the commands that are not prefixes
-themselves.
+You can use these when you're in the ~magit-status~ buffer. The list below can also be accessed by pressing ~h~, so there's no need to memorize this wiki page. Commands will open popup buffers listing infix arguments and suffix commands.
 
 | Key   | Description          |
 |-------+----------------------|
