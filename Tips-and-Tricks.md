@@ -88,12 +88,13 @@ Sometimes it can be desirable to monitor the precise Git commands, that are exec
   (let ((magit-display-buffer-noselect t))
     (magit-process-buffer)))
 
-(advice-add 'magit-process-insert-section :before #'auto-display-magit-process-buffer)
+(advice-add 'magit-process-insert-section :before
+	    #'auto-display-magit-process-buffer)
 ```
 
 ### Handling self defined prompt
 
-Sometimes hooks for git have self defined prompt, not only yes-or-no, username, or password. Magit provides `magit-process-prompt-functions` to let user add the handler for the special prompt. Below is an example to handle the prompt like:
+Sometimes hooks for git have self defined prompt, not only yes-or-no, username, or password.  Magit provides `magit-process-prompt-functions` to let user add the handler for the special prompt.  Below is a user-provided example to handle the prompt like:
 
 > Below files need ...
 > ...
@@ -102,7 +103,8 @@ Sometimes hooks for git have self defined prompt, not only yes-or-no, username, 
 ```elisp
 (defun magit-process-apply-force-or-cancel-prompt-hook (proc str)
   "Hook method to handle STR in magit process filter with PROC."
-  (when-let ((regex " [[(]\\([Aa]\\(?:pply\\)?\\)[/|]\\([Ff]\\(?:orce\\)?\\)[/|]\\([Cc]\\(?:ancel\\)?\\)[])] ?[?:] ?$")
+  (when-let ((regex " [[(]\\([Aa]\\(?:pply\\)?\\)[/|]\\([Ff]\\(?:orce\\)?\\)\
+[/|]\\([Cc]\\(?:ancel\\)?\\)[])] ?[?:] ?$")
              (beg (string-match regex str))
              (choices '(?a ?f ?c))
              (resize-mini-windows t))
@@ -120,18 +122,14 @@ Sometimes hooks for git have self defined prompt, not only yes-or-no, username, 
                        (save-excursion
                          (goto-char (point-max))
                          (search-backward prompt-start-regex)
-                         (setq prompt-str (concat (string-trim-right (buffer-substring (point) (point-max))) "\n" str))
-                         )
-                       )
-                     )
-                   (read-char-choice prompt-str choices t)
-                   )
-                 ) )
-       "\n"))
-     )
-    )
-  )
+                         (setq prompt-str
+			       (concat (string-trim-right
+					(buffer-substring (point) (point-max)))
+				       "\n" str)))))
+                   (read-char-choice prompt-str choices t))))
+       "\n")))))
 
-(add-hook 'magit-process-prompt-functions #'magit-process-apply-force-or-cancel-prompt-hook)
+(add-hook 'magit-process-prompt-functions
+	  #'magit-process-apply-force-or-cancel-prompt-hook)
 ```
 
