@@ -15,7 +15,7 @@ That list is later used by `magit-update-uncommitted-buffers',
 provided it is a member of `magit-post-refresh-hook'.  If it is
 not, then don't save anything here."
   (when (memq 'magit-update-uncommitted-buffers magit-post-refresh-hook)
-    (setq magit--modified-files (magit-modified-files t))))
+    (setq magit--modified-files (magit-unstaged-files t))))
 
 (add-hook 'magit-pre-refresh-hook #'magit-maybe-cache-modified-files)
 (add-hook 'magit-pre-call-git-hook #'magit-maybe-cache-modified-files)
@@ -29,7 +29,7 @@ uncommitted changes before running the current Magit command
 and/or that does so now."
   (let ((topdir (magit-toplevel)))
     (dolist (file (delete-consecutive-dups
-                   (sort (nconc (magit-modified-files t)
+                   (sort (nconc (magit-unstaged-files t)
                                 magit--modified-files)
                          #'string<)))
       (--when-let (find-buffer-visiting (expand-file-name file topdir))
