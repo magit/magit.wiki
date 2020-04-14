@@ -59,7 +59,7 @@ If you haven't done so yet, then you might want to read
 now.
 
 You might also want to look at the
-[changes](https://git.sr.ht/~kyleam/emacs.d/commit/797591e74c023391796f34f3c6f992ed96873350)
+[changes](https://git.kyleam.com/emacs.d/commit/?id=797591e74c023391796f34f3c6f992ed96873350)
 Kyle (one of the maintainers) had to make to his configuration.  That
 should give you quite a few examples.
 
