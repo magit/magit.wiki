@@ -1,5 +1,3 @@
-**draft**
-
 # Introduction
 
 The source file for the Magit manual is `magit.org` (located in
