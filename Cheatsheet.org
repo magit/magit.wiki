@@ -55,7 +55,14 @@ sections.
   
 * Prefix commands
 
-You can use these when you're in the ~magit-status~ buffer. The list below can also be accessed by pressing ~h~, so there's no need to memorize this wiki page. Commands will open popup buffers listing infix arguments and suffix commands.
+These popup/prefix commands are available in all Magit buffers using
+these key bindings.  They are also available indirectly from the
+"dispatch prefix" (aka the "the popup of popups"), which itself is
+available in Magit buffers on ~h~.  In non-Magit buffers that dispatcher
+is available on ~C-x M-g~.
+
+Therefore you don't have to memorize all these bindings, just ~h~
+and maybe ~C-x M-g~.
 
 | Key   | Description          |
 |-------+----------------------|
