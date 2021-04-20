@@ -54,6 +54,27 @@ the other things displayed in the status buffer, use this:
 
 Also see https://github.com/magit/magit/issues/2219.
 
+### Ask for confirmation before pushing to origin/master
+
+The convenient keybindings for magit actions can make it awfully easy to unintentionally do something bad that you would never do if you had to type out the git commands, and pushing to upstream -- typically `origin/master` -- isn't always easy to recover from.
+
+The following advice adds a `yes-or-no-p` query to the `magit-push-current-to-upstream` command (i.e. the `P u` binding). If you generally want to push to your push remote, and only occasionally want to push to upstream, you may find this a convenient safety net.
+
+```lisp
+;; Protect against accidental pushes to upstream
+(defun query-magit-push-upstream (args)
+  "Advice for `query-magit-push-upstream'.
+
+Prompt for confirmation before permitting a push to upstream."
+  (when-let ((branch (magit-get-current-branch)))
+    (unless (yes-or-no-p (format "Push %s branch upstream to %s? "
+                                 branch
+                                 (magit-get "branch" branch "remote")))
+      (user-error "Push to upstream aborted by user"))))
+
+(advice-add 'magit-push-current-to-upstream :before #'query-magit-push-upstream)
+```
+
 ### Cycle margin visibility
 
 ```lisp
