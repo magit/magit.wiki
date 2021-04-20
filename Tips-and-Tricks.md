@@ -69,7 +69,8 @@ Prompt for confirmation before permitting a push to upstream."
   (when-let ((branch (magit-get-current-branch)))
     (unless (yes-or-no-p (format "Push %s branch upstream to %s? "
                                  branch
-                                 (magit-get "branch" branch "remote")))
+                                 (or (magit-get-upstream-branch branch)
+                                     (magit-get "branch" branch "remote"))))
       (user-error "Push to upstream aborted by user"))))
 
 (advice-add 'magit-push-current-to-upstream :before #'query-magit-push-upstream)
