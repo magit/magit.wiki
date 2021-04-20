@@ -63,7 +63,7 @@ The following advice adds a `yes-or-no-p` query to the `magit-push-current-to-up
 ```lisp
 ;; Protect against accidental pushes to upstream
 (defun query-magit-push-upstream (args)
-  "Advice for `query-magit-push-upstream'.
+  "Advice for `magit-push-current-to-upstream'.
 
 Prompt for confirmation before permitting a push to upstream."
   (when-let ((branch (magit-get-current-branch)))
