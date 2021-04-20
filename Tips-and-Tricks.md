@@ -62,18 +62,14 @@ The following advice adds a `yes-or-no-p` query to the `magit-push-current-to-up
 
 ```lisp
 ;; Protect against accidental pushes to upstream
-(defun query-magit-push-upstream (args)
-  "Advice for `magit-push-current-to-upstream'.
-
-Prompt for confirmation before permitting a push to upstream."
+(define-advice magit-push-current-to-upstream (:before (args) query-yes-or-no)
+  "Prompt for confirmation before permitting a push to upstream."
   (when-let ((branch (magit-get-current-branch)))
     (unless (yes-or-no-p (format "Push %s branch upstream to %s? "
                                  branch
                                  (or (magit-get-upstream-branch branch)
                                      (magit-get "branch" branch "remote"))))
       (user-error "Push to upstream aborted by user"))))
-
-(advice-add 'magit-push-current-to-upstream :before #'query-magit-push-upstream)
 ```
 
 ### Cycle margin visibility
