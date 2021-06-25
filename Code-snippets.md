@@ -1,5 +1,3 @@
-## `magit-log-trace-definition-function` implementations
-
 ## `magit-update-uncommitted-buffer-hook`
 
 Magit no longer provides a hook that is run in each buffer that visits a file that is being tracked in the current repository whenever it refreshes the current Magit buffer. It used to provide such a hook and made use of it itself, but that was highly inefficient and so it was removed.
