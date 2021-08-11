@@ -19,8 +19,6 @@ As a reminder, please don't override the default bindings, either.
     A B C D E F G H I   K L M   O P   R S T U V W X Y Z
     a b c d e f g h i j k l m n o p q r s t u v w x y z
 
-Notes: `C` is only used in `magit-file-section-map` and `magit-hunk-section-map`.
-
 ## Symbol Availability
 
     ` ( ) { } [ ] _ | \ " ; , . *
