@@ -6,6 +6,8 @@ This page is dedicated to tips n' tricks. Feel free to add you own.
 - [Miscellaneous](#miscellaneous)
     - [Ignoring whitespace changes in status diffs](#ignoring-whitespace-changes-in-status-diffs)
     - [Jump to status buffer while using ido to open a file](#jump-to-status-buffer-while-using-ido-to-open-a-file)
+- [Inspecting hints](#inspecting-hints)
+    - [Compare current branch to another](#compare-current-branch-to-another)
 - [Performance hints](#performance-hints)
     - [Performance with virtualbox-mounted directories is bad](#performance-with-virtualbox-mounted-directories-is-bad)
 - [Workflow tips](#workflow-tips)
@@ -32,6 +34,18 @@ Similar to how it's possible to instead open a directory in dired while
 completing a file name (using `C-d`) you can also instead bring up the
 appropriate Magit status buffer.  This does require some setup, see
 `ido-enter-magit-status`'s doc-string.
+
+## Inspecting hints
+
+### Compare current branch to another
+
+`diff range` is what you want.  The docs do say this but I wish this was clearer.  `d r` asks for
+a range but you give it the branch you want to compare to.  For example, if you're on branch `feature` and want to compare to `master`:
+
+```
+d r
+Diff for range: master
+```
 
 ## Performance hints
 
