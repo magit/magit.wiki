@@ -1,3 +1,3 @@
-I guess this page is supposed to explain why `GIT_WORK_TREE` or `GIT_DIR` should not be set, but it has disappeared 😿.
+See https://github.com/magit/magit/wiki/Don't-set-$GIT_DIR-and-alike
 
-Filed an [issue](https://github.com/magit/magit/issues/4633) to track this.
+(This is a temporary page for anyone running into [gh-4633](https://github.com/magit/magit/issues/4633), which is now resolved.)
