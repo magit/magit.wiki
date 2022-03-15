@@ -1,0 +1,1 @@
+I guess this page is supposed to explain why `GIT_WORK_TREE` or `GIT_DIR` should not be set, but it has disappeared 😿. Will file a bug
