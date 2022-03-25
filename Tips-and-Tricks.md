@@ -61,7 +61,6 @@ has the same issue and using ext2 helps
 ### History manipulation workflows
 
 See [History Manipulation](https://github.com/magit/magit/wiki/History-Manipulation).
-See [How to "Rewrite" in Magit 2.x](https://github.com/magit/magit/wiki/How-to-%22Rewrite%22-in-Magit-2.x)
 
 ## Useful code snippets
 
