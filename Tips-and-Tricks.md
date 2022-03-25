@@ -10,8 +10,6 @@ This page is dedicated to tips n' tricks. Feel free to add you own.
     - [Compare current branch to another](#compare-current-branch-to-another)
 - [Performance hints](#performance-hints)
     - [Performance with virtualbox-mounted directories is bad](#performance-with-virtualbox-mounted-directories-is-bad)
-- [Workflow tips](#workflow-tips)
-    - [History manipulation workflows](#history-manipulation-workflows)
 - [Useful code snippets](#useful-code-snippets)
     - [Show staged and unstaged changes, but nothing else](#show-staged-and-unstaged-changes-but-nothing-else)
     - [Ask for confirmation before pushing to origin/master](#ask-for-confirmation-before-pushing-to-originmaster)
@@ -55,12 +53,6 @@ Also see the performance hints [in the manual](http://magit.vc/manual/magit/Perf
 
 According to [#2108](https://github.com/magit/magit/issues/2108) Git
 has the same issue and using ext2 helps
-
-## Workflow tips
-
-### History manipulation workflows
-
-See [History Manipulation](https://github.com/magit/magit/wiki/History-Manipulation).
 
 ## Useful code snippets
 
