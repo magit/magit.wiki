@@ -1,7 +1,7 @@
 You have created this commit using Github, which sadly results in a
 corrupted commit.
 
-1. The messages of all commits that were created using `git` end with
+1. The messages of all commits that were created using ~git~ end with
    a newline character.  When a commit was created using Github, then
    that newline sadly is missing.
 
@@ -11,13 +11,13 @@ corrupted commit.
    single human, and as such naturally have higher standards than
    multi-billion dollar companies.
 
-2. The committer is `GitHub <noreply@github.com>`, which I find
+2. The committer is ~GitHub <noreply@github.com>~, which I find
    insulting.  The "committer" is not the same thing as the tool used
-   to create the commit.  Neither `git`, Magit nor any other decent
+   to create the commit.  Neither ~git~, Magit nor any other decent
    client does this.
 
 3. The author email address might be
-   `USERNAME@users.noreply.github.com`.  That's not very helpful when
+   ~USERNAME@users.noreply.github.com~.  That's not very helpful when
    someone needs to contact you.
 
 So please, clone your fork and fix the commit before force-pushing to
