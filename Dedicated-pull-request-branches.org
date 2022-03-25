@@ -20,7 +20,7 @@ This command creates and checks out a new branch starting at and
 tracking the current branch (in our case ~master~).  That branch in turn
 is reset to the last commit it shares with its upstream.  It is a bit
 more complicated than that and if you want to learn more, then please
-[[https://magit.vc/manual/magit/The-Branch-Popup.html][consult the manual]], but basically it turns this situation:
+[[https://magit.vc/manual/magit/Branch-Commands.html#Branch-Commands][consult the manual]], but basically it turns this situation:
 
 #+begin_src text
   [HEAD -> master] Improve new feature
