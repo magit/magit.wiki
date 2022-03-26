@@ -1,0 +1,27 @@
+| Key          | Plugin         | Repository           | First registered | Overrides?             |
+|--------------+----------------+----------------------+------------------+------------------------|
+| ~@~            | ~magit-annex~    | [[https://github.com/magit/magit-annex][magit/magit-annex]]    |       2016-09-18 |                        |
+| ~/~            | ~magit-stgit~    | [[https://github.com/magit/magit-stgit][magit/magit-stgit]]    |       2016-09-18 |                        |
+| ~T~            | ~magit-topgit~   | [[https://github.com/magit/magit-topgit][magit/magit-topgit]]   |       2016-09-18 | ~magit-notes-popup~      |
+| ~#~            | ~magit-gh-pulls~ | [[https://github.com/sigma/magit-gh-pulls][sigma/magit-gh-pulls]] |       2016-09-18 |                        |
+| ~H~            | ~magithub~       | [[https://github.com/vermiculus/magithub][vermiculus/magithub]]  |       2016-09-18 | ~magit-describe-section~ |
+| ' (obsolete) | ~forge~          | [[https://github.com/magit/forge][magit/forge]]          |       2018-11-29 |                        |
+| ~N~            | ~forge~          | [[https://github.com/magit/forge][magit/forge]]          |       2021-11-10 |                        |
+
+As a reminder, please don't override the default bindings, either.
+
+** Keys used by Magit itself
+
+#+begin_src text
+  0 1 2 3 4 5 6 7 8 9
+  !       $ % ^
+  + - : < > ?
+  A B C D E F G H I   K L M   O P   R S T U V W X Y Z
+  a b c d e f g h i j k l m n o p q r s t u v w x y z
+#+end_src
+
+** Symbol Availability
+
+#+begin_src text
+  ` ( ) { } [ ] _ | \ " ; , . *
+#+end_src
