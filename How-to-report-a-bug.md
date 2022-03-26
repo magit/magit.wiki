@@ -1,3 +1,5 @@
+<!-- Keep in sync with .github/ISSUE_TEMPLATE/bug_report.md -->
+
 ### Before you report a bug
 
 If you have just updated Magit, then restart Emacs. If that does not fix the issue, then also uninstall Magit and all dependencies that were updated at the same time, restart Emacs and then reinstall Magit.
