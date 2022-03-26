@@ -2,12 +2,25 @@ The list of frequently asked questions has been integrated into the
 manual.  The manual is also available online - the page with FAQ
 can be found [[https://magit.vc/manual/magit/FAQ.html][here]].
 
-At times you will find a list of frequently *and recently* asked
-questions below.  These questions are either only relevant for a short
-period of time and therefore won't be added to the manual or they just
-haven't been added to the manual yet.
+# *** Recent FAQ
+# At times you will find a list of frequently *and recently* asked
+# questions below.  These questions are either only relevant for a short
+# period of time and therefore won't be added to the manual or they just
+# haven't been added to the manual yet.
 
-You might also be interested in the following pages here on the wiki.
-They cover topics which many users need a little help with at first.
+# *** Other wiki pages
+# You might also be interested in the following pages here on the wiki.
+# They cover topics which many users need a little help with at first.
 
-- [[https://github.com/magit/magit/wiki/Pushing-with-Magit-from-Windows][Pushing with Magit from Windows]]
+*** Common problem areas
+**** Authentication
+
+Many users have difficulties connecting to services.  Here are some
+pages and hints that can help with that:
+
+- [[https://docs.github.com/en/github/using-git/which-remote-url-should-i-use][Which remote URL should I use?]]
+  ([[https://emacsair.me/assets/icons/external-link-12.svg]])
+- [[Pushing with Magit from Windows]]
+- Additional Magit helpers that aren't enabled by default:
+  - ~magit-process-password-auth-source~ (see docstring)
+  - ~magit-process-git-credential-manager-core~ (see docstring)

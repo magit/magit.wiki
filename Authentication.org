@@ -1,7 +1,0 @@
-This page collects tips that help with authentication issues.
-
-- [[https://docs.github.com/en/github/using-git/which-remote-url-should-i-use][Which remote URL should I use?]] (from github documentation)
-- [[Pushing with Magit from Windows]]
-- Additional Magit helpers that aren't enabled by default:
-  - ~magit-process-password-auth-source~ (see its doc-string)
-  - ~magit-process-git-credential-manager-core~ (see its doc-string)
