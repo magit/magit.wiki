@@ -27,7 +27,7 @@ command that you wish had more infix arguments and/or suffix commands.
 Then type `C-x l` to enter "edit mode".
 
 You will likely see the thing that you want to be available now.  But
-it is prefixes with a red number, unlike the commands that are usually
+it is prefixed with a red number, unlike the commands that are usually
 shown, which are prefixed by a green number.
 
 Type the key that would normally invoke that command.  Since we are in
