@@ -14,6 +14,8 @@ This page is dedicated to tips n' tricks. Feel free to add you own.
   - [[#cycle-margin-visibility][Cycle margin visibility]]
   - [[#automatically-displaying-the-process-buffer][Automatically displaying the process buffer]]
   - [[#handling-third-party-prompts][Handling third-party prompts]]
+  - [[#hook-run-per-file-visiting-buffer-when-magit-status-is-refreshed][Hook run per file-visiting buffer when Magit status is refreshed]]
+  - [[#updating-vcs-mode-line-information][Updating VC's mode-line information]]
 
 ** Miscellaneous
 *** Ignoring whitespace changes in status diffs
