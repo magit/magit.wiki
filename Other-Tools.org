@@ -42,6 +42,8 @@ See my similar list of [[https://github.com/magit/forge/wiki/Bookmarks][Forge-re
 - [[https://github.com/andys8/git-brunch][git-brunch]] A git command-line tool to work with branches. 2019
 - [[https://github.com/takaaki-kasai/git-foresta][git-foresta]] A text-based git log graph viewer. 2017
 - [[https://github.com/mkchoi212/fac][fac]] Easy-to-use CUI for fixing git conflicts. 2017
+- [[https://github.com/Piturnah/gex][gex]] Cross-platform git workflow improvement tool inspired by
+  Magit. 2022
 
 ** GUI
 
