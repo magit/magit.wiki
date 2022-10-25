@@ -92,7 +92,7 @@ the contributor when that is ~master~.  A branch by that name already
 exists in the maintainer's local repository, so ~pr-NUMBER~ has to be
 used instead. Because the mechanism provided by Git to configure the
 push-target only allows configuring the remote itself but, unlike for
-the upstream, not the remote branch; the name of the branch that ~p p~
+the upstream, not the remote branch; the name of the branch that ~P p~
 pushes to is always the same as the name of the local branch.  Because
 the maintainer cannot push to a random new branch on a fork, the fork
 cannot be used as the push-remote, so the upstream repository is used
