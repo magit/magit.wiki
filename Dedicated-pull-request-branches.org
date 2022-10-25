@@ -38,7 +38,7 @@ into this:
   Initial import
 #+end_src
 
-After you have done this, you can push the new branch using ~p p~ as
+After you have done this, you can push the new branch using ~P p~ as
 usual.  Finally restart the process of asking for your changes to be
 merged.
 
