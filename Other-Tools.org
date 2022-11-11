@@ -16,6 +16,8 @@ See my similar list of [[https://github.com/magit/forge/wiki/Bookmarks][Forge-re
 
 ** Editor extensions
 
+Many of them are [[https://github.com/magit/magit/wiki/Inspired-by-Magit]["Inspired by Magit"]].
+
 - [[https://github.com/TimUntersberger/neogit][neogit]] A work-in-progress Magit clone for Neovim that is geared
   toward the Vim philosophy. 2020
 - [[https://github.com/jreybert/vimagit][vimagit]] Ease your git workflow within vim. 2015
