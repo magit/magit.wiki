@@ -25,6 +25,7 @@ See my similar list of [[https://github.com/magit/forge/wiki/Bookmarks][Forge-re
 - [[https://github.com/timbrel/GitSavvy][GitSavvy]] Sublime Text plugin providing probably all git has to
   offer. 2015
 - [[https://github.com/SublimeGit/SublimeGit][SublimeGit]] Git integration for Sublime Text 2 and 3. 2013
+- [[https://github.com/Odie/gitabra][gitabra] A little Magit in neovim.  2021
 - [[https://github.com/gitkraken/vscode-gitlens][vscode-gitlens]] GitLens supercharges Git inside VS Code and unlocks
   untapped knowledge within each repository. 2016
 
