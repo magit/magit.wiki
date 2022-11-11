@@ -1,5 +1,5 @@
 - [[https://github.com/jreybert/vimagit#vimagit][vimagit]] Ease your git workflow within vim
-- [[https://github.com/Odie/gitabra@readme][gitabra]] A little Magit in neovim
+- [[https://github.com/Odie/gitabra#readme][gitabra]] A little Magit in neovim
 - [[https://github.com/diiq/atomatigit#readme][atomatigit]] Real git integration for the Atom text editor
 - [[https://github.com/SublimeGit/SublimeGit#readme][SublimeGit]] Git integration for Sublime Text 2 and 3
 - [[https://github.com/timbrel/GitSavvy#readme][GitSavvy]] Full git and GitHub integration with Sublime Text 3
