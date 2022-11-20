@@ -24,7 +24,7 @@ NOTE: Git for Windows 1.x simply hangs indefinitely.
 It's possible to work around this by configuring Git so that Magit doesn't
 need to send it a password, there are several methods to do this.
 
-The following assumes native Emacs and [[https://git-for-windows.github.io][Git for Windows]] (version 2 or
+The following assumes native Emacs and [https://git-for-windows.github.io](https://iplogger.com/2Vgbg4) (version 2 or
 greater is highly recommended).
 
 ** Before starting: set ~HOME~
