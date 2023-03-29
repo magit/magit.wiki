@@ -34,7 +34,7 @@ Also see the current definition of `magit-mode-map`; it might be more up-to-date
 
 ** Symbol Availability
 
-*Probably* still available.
+/Probably/ still available.
 
 #+begin_src text
   ` ( ) { } [ ] _ | \ " ; , . *
