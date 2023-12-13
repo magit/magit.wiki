@@ -63,8 +63,8 @@ Click on ~Compare & pull request~ and you are back to the page used to
 create a new pull-request, from which you were previously send here.
 
 If you pushed your changes to your ~main~ branch on the other hand,
-then you have to go to the upstream repository, click on ~Pull
-Requests~, click on ~New pull request~, click on ~compare across forks~,
+then you have to go to the upstream repository, click on ~Pull Requests~,
+click on ~New pull request~, click on ~compare across forks~,
 click on ~head fork: magit/magit~, locate and click on ~your-fork/magit~,
 and click on ~Create pull request~.  I am guessing that Github
 intentionally makes this so cumbersome to encourage users to always
