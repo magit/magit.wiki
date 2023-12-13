@@ -99,8 +99,8 @@ cannot be used as the push-remote, so the upstream repository is used
 instead.
 
 The result is that the maintainer cannot easily see whether the
-contributor has pushed further commits (they won't appear in ~Unpulled
-from {push-target}~ and then easily pull them (~F p~ won't work).
-Likewise the maintainer cannot push any commits to the push-remote
+contributor has pushed further commits (they won't appear in
+~Unpulled from {push-target}~ and then easily pull them (~F p~ won't
+work). Likewise the maintainer cannot push any commits to the push-remote
 branch; instead s/he has to push them to ~origin/pr-NUMBER~ and then
 instruct the contributor on how to deal with that.
