@@ -1,7 +1,7 @@
 This page provides instructions on how to quickly create a dedicated
 branch before creating a pull-request and why we ask you to do so.
 
-Magit's [[https://github.com/magit/magit/blob/master/.github/PULL_REQUEST_TEMPLATE][PULL_REQUEST_TEMPLATE]] which is shown when you create a new
+Magit's [[https://github.com/magit/magit/blob/main/.github/PULL_REQUEST_TEMPLATE][PULL_REQUEST_TEMPLATE]] which is shown when you create a new
 pull-request, links to this page.  Feel free to link here from the
 ~PULL_REQUEST_TEMPLATE~ of your own repositories.
 
@@ -10,22 +10,22 @@ pull-request, links to this page.  Feel free to link here from the
 Press ~b c~ to create and checkout a new feature branch.  Then make
 changes and create commits.
 
-* Creating a feature branch after committing to ~master~ using Magit
+* Creating a feature branch after committing to ~main~ using Magit
 
 If you have already created commits before creating and checking out a
 feature branch, either because you forgot to or on purpose, then press
 ~b s~ to spin-off a new feature branch.
 
 This command creates and checks out a new branch starting at and
-tracking the current branch (in our case ~master~).  That branch in turn
+tracking the current branch (in our case ~main~).  That branch in turn
 is reset to the last commit it shares with its upstream.  It is a bit
 more complicated than that and if you want to learn more, then please
 [[https://magit.vc/manual/magit/Branch-Commands.html#Branch-Commands][consult the manual]], but basically it turns this situation:
 
 #+begin_src text
-  [HEAD -> master] Improve new feature
+  [HEAD -> main] Improve new feature
   New feature
-  [origin/master] Some old bugfix
+  [origin/main] Some old bugfix
   Initial import
 #+end_src
 
@@ -34,7 +34,7 @@ into this:
 #+begin_src text
   [HEAD -> feature] Improve new feature
   New feature
-  [master] [origin/master] Some old bugfix
+  [main] [origin/main] Some old bugfix
   Initial import
 #+end_src
 
@@ -47,7 +47,7 @@ merged.
 If you do not have access to Magit then you can also create a new
 branch on Github.
 
-Go to your forks entry page and click on the ~Branch: master~ button and
+Go to your forks entry page and click on the ~Branch: main~ button and
 type the new branch name into the text field that appears.
 
 * Benefits for the contributor
@@ -62,7 +62,7 @@ button is displayed on your fork on Github.
 Click on ~Compare & pull request~ and you are back to the page used to
 create a new pull-request, from which you were previously send here.
 
-If you pushed your changes to your ~master~ branch on the other hand,
+If you pushed your changes to your ~main~ branch on the other hand,
 then you have to go to the upstream repository, click on ~Pull
 Requests~, click on ~New pull request~, click on ~compare across forks~,
 click on ~head fork: magit/magit~, locate and click on ~your-fork/magit~,
@@ -88,7 +88,7 @@ also delete the fork remote after merging the pull-request.
 branches.)
 
 Unfortunately it is not possible to use the branch name "chosen" by
-the contributor when that is ~master~.  A branch by that name already
+the contributor when that is ~main~.  A branch by that name already
 exists in the maintainer's local repository, so ~pr-NUMBER~ has to be
 used instead. Because the mechanism provided by Git to configure the
 push-target only allows configuring the remote itself but, unlike for
