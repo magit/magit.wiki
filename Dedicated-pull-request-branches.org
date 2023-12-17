@@ -74,7 +74,7 @@ is not cumbersome enough.
 * Benefits for the maintainers
 
 When using Magit, maintainers can quickly check out a pull-request by
-typing ~b n~.  Unlike Git aliases that can be found in the wild this
+typing ~b f~.  Unlike Git aliases that can be found in the wild this
 does not just create a branch, it also configures it properly.  Among
 other things, the local branch has the name chosen by the contributor,
 the fork is added as a remote, the upstream is set to the branch
