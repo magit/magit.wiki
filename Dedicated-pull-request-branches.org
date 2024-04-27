@@ -47,7 +47,7 @@ merged.
 If you do not have access to Magit then you can also create a new
 branch on Github.
 
-Go to your forks entry page and click on the ~Branch: main~ button and
+Go to your fork's entry page and click on the ~Branch: main~ button and
 type the new branch name into the text field that appears.
 
 * Benefits for the contributor
