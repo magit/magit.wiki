@@ -60,7 +60,7 @@ button is displayed on your fork on Github.
 #+end_src
 
 Click on ~Compare & pull request~ and you are back to the page used to
-create a new pull-request, from which you were previously send here.
+create a new pull-request, from which you were previously sent here.
 
 If you pushed your changes to your ~main~ branch on the other hand,
 then you have to go to the upstream repository, click on ~Pull Requests~,
