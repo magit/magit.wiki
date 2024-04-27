@@ -30,7 +30,7 @@ it is an uphill battle.
 ** Generating ~magit.texi~
 
 Assuming that a suitable version of Org has been installed, you can
-generate ~magit.texi~ by pressing ~C-c C-e i t~ in the buffer vising
+generate ~magit.texi~ by pressing ~C-c C-e i t~ in the buffer visiting
 ~magit.org~.  To also generate ~magit.info~, use ~C-c C-e i i~.
 
 On the command line you can update just ~magit.texi~ using:
