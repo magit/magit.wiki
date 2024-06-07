@@ -11,13 +11,21 @@ my other packages.
 ** Org's ~texinfo~ exporter
 
 ~magit.org~ is exported to ~magit.texi~ using Org mode's export feature
-(specifically the ~texinfo~ exporter).  Currently this requires the
-development version of Org (at least ~release_9.5.2-390-g282a01f22~).
+(specifically the ~texinfo~ exporter).  At least Org 9.6 is required.
 
-If you don't want to, you don't have to install Org's development
-version.  Just edit ~magit.org~ and leave the rest to us.  We will then
-run the commands described below and amend the generated changes to
-your commit before merging them.
+** Generating ~magit.texi~
+
+To generate just ~magit.texi~ use:
+
+#+begin_src text
+  make texi
+#+end_src
+
+Or to generate all output formats:
+
+#+begin_src text
+  make docs
+#+end_src
 
 ** Tracking ~magit.texi~
 
@@ -27,24 +35,6 @@ convert ~*.org~ files to ~*.texi~.  Because of that the generated file
 currently has to be checked into Git.  I am trying to change that but
 it is an uphill battle.
 
-** Generating ~magit.texi~
-
-Assuming that a suitable version of Org has been installed, you can
-generate ~magit.texi~ by pressing ~C-c C-e i t~ in the buffer visiting
-~magit.org~.  To also generate ~magit.info~, use ~C-c C-e i i~.
-
-On the command line you can update just ~magit.texi~ using:
-
-#+begin_src text
-  make texi
-#+end_src
-
-Or ~magit.texi~ as well as ~magit.info~ using:
-
-#+begin_src text
-  make texi info
-#+end_src
-
-Note that you have to specify *both* targets.  ~texi~ is *not* a
-dependency of ~info~, because if it were, then users would need the
-latest Org release to generate the manual.
+If you are stuck on an older Org release, just edit ~magit.org~ and
+mention in the pull-request, that you were unable to generate
+~magit.texi~.
