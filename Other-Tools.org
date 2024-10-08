@@ -17,97 +17,103 @@ See my similar list of [[https://github.com/magit/forge/wiki/Bookmarks][Forge-re
 ** Editor extensions
 
 Many of them are [[https://github.com/magit/magit/wiki/Inspired-by-Magit]["Inspired by Magit"]].
+# Keep in sync with that page.
 
-- [[https://github.com/NeogitOrg/neogit][neogit]] A work-in-progress Magit clone for Neovim that is geared
-  toward the Vim philosophy. 2020
-- [[https://github.com/jreybert/vimagit][vimagit]] Ease your git workflow within vim. 2015
-- [[https://github.com/kahole/edamagit][edamagit]] Magit for VSCode, inspired by the awesome original
-  Magit. 2019
-- [[https://github.com/diiq/atomatigit][atomatigit]] Real git integration for the Atom text editor. 2014
-- [[https://github.com/timbrel/GitSavvy][GitSavvy]] Sublime Text plugin providing probably all git has to
-  offer. 2015
-- [[https://github.com/SublimeGit/SublimeGit][SublimeGit]] Git integration for Sublime Text 2 and 3. 2013
-- [[https://github.com/Odie/gitabra][gitabra]] A little Magit in neovim.  2021
-- [[https://github.com/gitkraken/vscode-gitlens][vscode-gitlens]] GitLens supercharges Git inside VS Code and unlocks
-  untapped knowledge within each repository. 2016
+- for [neo]vim
+  - [[https://github.com/jreybert/vimagit][vimagit]] Ease your git workflow within vim /— since 2015/
+  - [[https://github.com/NeogitOrg/neogit][neogit]] An interactive and powerful Git interface for Neovim,
+    inspired by Magit /— since 2020/
+  - [[https://github.com/Odie/gitabra][gitabra]] A little Magit in neovim /— since 2021/
+- for VSCode
+  - [[https://github.com/gitkraken/vscode-gitlens][vscode-gitlens]] Supercharge Git inside VS Code and unlock untapped
+    knowledge within each repository /— since 2016/
+  - [[https://github.com/kahole/edamagit][edamagit]] Magit for VSCode, inspired by the awesome original Magit
+    /— since 2019/
+- for Atom
+  - [[https://github.com/diiq/atomatigit][atomatigit]] Real git integration for the Atom text editor
+    /— since 2014/
+- for Sublime
+  - [[https://github.com/SublimeGit/SublimeGit][SublimeGit]] Git integration for Sublime Text 2 and 3 /— since 2013/
+  - [[https://github.com/timbrel/GitSavvy][GitSavvy]] Sublime Text plugin providing probably all git has to
+    offer /— since 2015/
 
 ** TUI
 
-- [[https://github.com/jonas/tig][tig]] An ncurses-based text-mode interface for git. 2006
+- [[https://github.com/jonas/tig][tig]] An ncurses-based text-mode interface for git /— since 2006/
 - [[https://github.com/jesseduffield/lazygit][lazygit]] A simple terminal UI for git commands, written in Go with
-  the gocui library. 2018
+  the gocui library /— since 2018/
 - [[https://github.com/rgburke/grv][grv]] GRV is a terminal based interface for viewing Git
-  repositories. 2017
-- [[https://github.com/wfxr/forgit][forgit]] Utility tool for using git interactively. 2017
+  repositories /— since 2017/
+- [[https://github.com/wfxr/forgit][forgit]] Utility tool for using git interactively /— since 2017/
 - [[https://github.com/extrawurst/gitui][gitui]] Provides you with the comfort of a git GUI but right in your
-  terminal. 2020
-- [[https://github.com/hugit-project/hugit][hugit]] The humane Terminal UI for git. 2019
-- [[https://github.com/andys8/git-brunch][git-brunch]] A git command-line tool to work with branches. 2019
-- [[https://github.com/takaaki-kasai/git-foresta][git-foresta]] A text-based git log graph viewer. 2017
-- [[https://github.com/mkchoi212/fac][fac]] Easy-to-use CUI for fixing git conflicts. 2017
+  terminal /— since 2020/
+- [[https://github.com/hugit-project/hugit][hugit]] The humane Terminal UI for git /— since 2019/
+- [[https://github.com/andys8/git-brunch][git-brunch]] A git command-line tool to work with branches /— since 2019/
+- [[https://github.com/takaaki-kasai/git-foresta][git-foresta]] A text-based git log graph viewer /— since 2017/
+- [[https://github.com/mkchoi212/fac][fac]] Easy-to-use CUI for fixing git conflicts /— since 2017/
 - [[https://github.com/Piturnah/gex][gex]] Cross-platform git workflow improvement tool inspired by
-  Magit. 2022
+  Magit /— since 2022/
 
 ** GUI
 
-- [[https://github.com/git-up/GitUp][gitup]] Work quickly, safely, and without headaches.  2015
+- [[https://github.com/git-up/GitUp][gitup]] Work quickly, safely, and without headaches /— since 2015/
 
 ** CLI
 
 - [[https://github.com/chriswalz/bit][bit]] An experimental modernized git CLI built on top of git that
-  provides happy defaults and other niceties. 2020
+  provides happy defaults and other niceties /— since 2020/
 - [[https://github.com/arxanas/git-branchless][git-branchless]] A suite of tools which enhances Git in several ways.
   It makes Git easier to use, both for novices and for power
-  users. 2020
+  users /— since 2020/
 - [[https://github.com/git-town/git-town][git-town]] Git Town makes Git more efficient, especially for large
-  teams.  2014
-- [[http://rondevera.github.io/twig/][twig]] Your personal Git branch assistant. 2011
+  teams /— since 2014/
+- [[http://rondevera.github.io/twig/][twig]] Your personal Git branch assistant /— since 2011/
 
 ** By task
 
 *** Diffing
 
 - [[https://github.com/wilfred/difftastic][difftastic]] A structural diff tool that compares files based on their
-  syntax. 2014
+  syntax /— since 2014/
 - [[https://github.com/dandavison/delta][delta]] A syntax-highlighting pager for git, diff, and grep
-  output. 2019
+  output /— since 2019/
 - [[https://github.com/so-fancy/diff-so-fancy][diff-so-fancy]] Strives to make your diffs human readable instead of
-  machine readable. 2016
+  machine readable /— since 2016/
 - [[https://github.com/pierstitus/klondiff][klondiff]] An improved diff algorithm, inspired by the Patience diff
-  algorithm. 2016
+  algorithm /— since 2016/
 - [[https://github.com/janestreet/][patdiff]] An OCaml implementation of Bram Cohen's patience diff
   algorithm, with a few extra conveniences for comparing code and
-  config files.  2013
+  config files /— since 2013/
 - [[https://github.com/ladderlife/autochrome][autochrome]] A program for structurally diffing and highlighting
-  clojure source code. 2017
+  clojure source code /— since 2017/
 - (el) [[https://github.com/afnanenayet/diffsitter][diffsitter]] Creates semantically meaningful diffs that ignore
-  formatting differences like spacing. 2020
+  formatting differences like spacing /— since 2020/
 - (el) [[https://github.com/vindarel/colisper][colisper]] Comby makes it easy to match code structures. It can
-  output a diff or change the code in-place. 2020
+  output a diff or change the code in-place /— since 2020/
 
 *** Staging
 
 - [[https://github.com/andrewshadura/git-crecord][git-crecord]] Allows users to interactively select changes to commit
-  or stage using a ncurses-based text user interface. 2008
+  or stage using a ncurses-based text user interface /— since 2008/
 
 *** Submodules
 
 - [[https://github.com/apenwarr/git-subtrac][git-subtrac]] Collects the entire contents of the entire history of
-  all your submodules (recursively) into a separate git branch. 2019
+  all your submodules (recursively) into a separate git branch /— since 2019/
 
 *** Multi-Repo Management
 
 Also see list at end of [[https://myrepos.branchable.com][https://myrepos.branchable.com]].
 
-- [[https://myrepos.branchable.com][myrepos]] A tool to manage all your version control repositories. 2007
-- [[https://github.com/nosarthur/gita][gita]] Command-line tool to manage multiple Git repos. 2018
+- [[https://myrepos.branchable.com][myrepos]] A tool to manage all your version control repositories /— since 2007/
+- [[https://github.com/nosarthur/gita][gita]] Command-line tool to manage multiple Git repos /— since 2018/
 
 *** Merging & Rebasing
 
 - (git) [[https://medium.com/@porteneuve/fix-conflicts-only-once-with-git-rerere-7d116b2cec67][git rerere]] Fix conflicts only once.
 - [[https://gitlab.com/wavexx/git-assembler][git-assembler]] Perform automatic merge and rebase operations
   following a simple declarative script. Like “make”, for
-  branches. 2019
+  branches /— since 2019/
 
 *** Encryption
 
@@ -121,16 +127,16 @@ Also see list at end of [[https://myrepos.branchable.com][https://myrepos.branch
 *** Analytics
 
 - [[https://github.com/src-d/hercules][hercules]] Fast, insightful and highly customizable Git history
-  analysis. 2016
+  analysis /— since 2016/
 
 *** Various Commands
 
 - (git-branchless) [[https://blog.waleedkhan.name/in-memory-rebases/][git move]] A drop-in 10x faster replacement for git rebase.
 - (git-branchless) [[https://blog.waleedkhan.name/git-undo/][git undo]] Undo any operation to the commit graph.
-- [[https://github.com/orhun/git-cliff][git-cliff]] Changelog Generator that follows Conventional Commit. 2020
+- [[https://github.com/orhun/git-cliff][git-cliff]] Changelog Generator that follows Conventional Commit /— since 2020/
 
 *** And now for something completely different
 
-- [[https://github.com/presslabs/gitfs][gitfs]] A FUSE file system that fully integrates with git. 2014
+- [[https://github.com/presslabs/gitfs][gitfs]] A FUSE file system that fully integrates with git /— since 2014/
 - [[https://github.com/mergestat/mergestat-lite][mergestat-lite]] A command-line tool for running SQL queries on git
-  repositories and related data sources. 2020
+  repositories and related data sources /— since 2020/

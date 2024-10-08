@@ -1,18 +1,33 @@
 Extensions for other editors:
 
-- [[https://github.com/jreybert/vimagit#vimagit][vimagit]] Ease your git workflow within vim
-- [[https://github.com/Odie/gitabra#readme][gitabra]] A little Magit in neovim
-- [[https://github.com/diiq/atomatigit#readme][atomatigit]] Real git integration for the Atom text editor
-- [[https://github.com/SublimeGit/SublimeGit#readme][SublimeGit]] Git integration for Sublime Text 2 and 3
-- [[https://github.com/timbrel/GitSavvy#readme][GitSavvy]] Full git and GitHub integration with Sublime Text 3
-- [[https://github.com/kahole/edamagit][edamagit]] Magit for VSCode, inspired by the awesome original Magit
+# Keep in sync with "Other Tools".
+
+- for [neo]vim
+  - [[https://github.com/jreybert/vimagit][vimagit]] Ease your git workflow within vim /— since 2015/
+  - [[https://github.com/NeogitOrg/neogit][neogit]] An interactive and powerful Git interface for Neovim,
+    inspired by Magit /— since 2020/
+  - [[https://github.com/Odie/gitabra][gitabra]] A little Magit in neovim /— since 2021/
+- for VSCode
+  - [[https://github.com/gitkraken/vscode-gitlens][vscode-gitlens]] Supercharge Git inside VS Code and unlock untapped
+    knowledge within each repository /— since 2016/
+  - [[https://github.com/kahole/edamagit][edamagit]] Magit for VSCode, inspired by the awesome original Magit
+    /— since 2019/
+- for Atom
+  - [[https://github.com/diiq/atomatigit][atomatigit]] Real git integration for the Atom text editor
+    /— since 2014/
+- for Sublime
+  - [[https://github.com/SublimeGit/SublimeGit][SublimeGit]] Git integration for Sublime Text 2 and 3 /— since 2013/
+  - [[https://github.com/timbrel/GitSavvy][GitSavvy]] Sublime Text plugin providing probably all git has to
+    offer /— since 2015/
 
 Stand-alone clients:
 
 - [[https://github.com/Piturnah/gex][gex]] Cross-platform git workflow improvement tool inspired by
-  Magit. 2022
+  Magit /— since 2022/
 
 (I apprechiate it if you mention Magit as an inspiration for your extension but
 please avoid naming it "...magit" *and* describing it as "Magit for X", because
 if you do those things, then its users will call it just "Magit" and I would
 prefer if only Magit were named Magit.)
+
+See also [[https://github.com/magit/magit/wiki/Other-Tools][Other Tools]].
