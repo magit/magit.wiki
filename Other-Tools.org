@@ -36,6 +36,8 @@ Many of them are [[https://github.com/magit/magit/wiki/Inspired-by-Magit]["Inspi
   - [[https://github.com/SublimeGit/SublimeGit][SublimeGit]] Git integration for Sublime Text 2 and 3 /— since 2013/
   - [[https://github.com/timbrel/GitSavvy][GitSavvy]] Sublime Text plugin providing probably all git has to
     offer /— since 2015/
+- For Lem
+  - [[https://github.com/lem-project/lem/blob/main/extensions/legit/README.md][legit]] An interactive version control system interface for Lem. /— since 2023/
 
 ** TUI
 
@@ -51,8 +53,12 @@ Many of them are [[https://github.com/magit/magit/wiki/Inspired-by-Magit]["Inspi
 - [[https://github.com/andys8/git-brunch][git-brunch]] A git command-line tool to work with branches /— since 2019/
 - [[https://github.com/takaaki-kasai/git-foresta][git-foresta]] A text-based git log graph viewer /— since 2017/
 - [[https://github.com/mkchoi212/fac][fac]] Easy-to-use CUI for fixing git conflicts /— since 2017/
+
+These are [[https://github.com/magit/magit/wiki/Inspired-by-Magit]["Inspired by Magit"]]:
+
 - [[https://github.com/Piturnah/gex][gex]] Cross-platform git workflow improvement tool inspired by
   Magit /— since 2022/
+- [[https://github.com/altsem/gitu][gitu]] It's Gitu! - A Git porcelain outside of Emacs /— since 2023/
 
 ** GUI
 
