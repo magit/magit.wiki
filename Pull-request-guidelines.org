@@ -36,7 +36,9 @@ applies to the commit messages.
 ** How to update the manual
 
 If you make changes to the manual, then edit only ~magit.org~.  Do not
-manually edit ~magit.texi~.  The latter has to be generated from the
-former.  If you want to do that yourself, then follow [[https://github.com/magit/magit/wiki/Documentation-tools-and-conventions][the
-instructions]].  Otherwise a maintainer will do it and amend that to
-your commit.
+update ~magit.texi~; a maintainer will do it and amend to your commit.
+
+You *could* run ~make texi~ to update ~magit.texi~, but please only do
+that after applying [[https://github.com/tarsiiformes/org/commit/8b438d265cf33a42018a85cc045cb820f6dc6813][this commit]] to Org; it reverts an unfortunate
+upstream change.
+
