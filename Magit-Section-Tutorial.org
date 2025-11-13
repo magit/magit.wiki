@@ -1,6 +1,6 @@
 * Prelude
 
-Please also see the [[https://magit.vc/manual/magit-section/][manual]] and keep in mind that Magit makes extensive
+Please also see the [[https://docs.magit.vc/magit-section/][manual]] and keep in mind that Magit makes extensive
 use of this library and is therefore full of interesting examples.
 
 This tutorial is very incomplete right now.  That will likely get

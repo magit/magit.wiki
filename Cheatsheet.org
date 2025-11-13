@@ -1,4 +1,4 @@
-You might also be interested in the [[https://magit.vc/manual/magit-refcard.pdf][Magit Reference Card]] (pdf).
+You might also be interested in the [[https://docs.magit.vc/magit-refcard.pdf][Magit Reference Card]] (pdf).
 
 * Section commands
 

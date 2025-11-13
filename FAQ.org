@@ -1,6 +1,6 @@
 The list of frequently asked questions has been integrated into the
 manual.  The manual is also available online - the page with FAQ
-can be found [[https://magit.vc/manual/magit/FAQ.html][here]].
+can be found [[https://docs.magit.vc/magit/FAQ.html][here]].
 
 # *** Recent FAQ
 # At times you will find a list of frequently *and recently* asked

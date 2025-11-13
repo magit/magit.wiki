@@ -49,4 +49,4 @@ that is problematic for three reasons.
 
 *** Still doesn't work for me!
 
-See [[https://magit.vc/manual/with-editor/Configuring-With_002dEditor.html][Configuring With-Editor]] and [[https://magit.vc/manual/with-editor/Debugging.html][Debugging With-Editor]].
+See [[https://docs.magit.vc/with-editor/Configuring-With_002dEditor.html][Configuring With-Editor]] and [[https://docs.magit.vc/with-editor/Debugging.html][Debugging With-Editor]].

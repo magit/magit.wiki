@@ -45,7 +45,7 @@ want to compare to ~master~:
 
 ** Performance hints
 
-Also see the performance hints [[http://magit.vc/manual/magit/Performance.html][in the manual]].
+Also see the performance hints [[http://docs.magit.vc/magit/Performance.html][in the manual]].
 
 *** Performance with virtualbox-mounted directories is bad
 
@@ -256,7 +256,7 @@ Emacs' own Version Control package, also known as VC, displays
 something like ~Git-master~ in the mode-line. When using Magit (but also
 when using VC I believe) this information is not always up to date.
 
-The Magit FAQ has an [[https://magit.vc/manual/magit/The-mode_002dline-information-isn_0027t-always-up_002dto_002ddate.html][entry on the subject]]. If after reading that and
+The Magit FAQ has an [[https://docs.magit.vc/magit/The-mode_002dline-information-isn_0027t-always-up_002dto_002ddate.html][entry on the subject]]. If after reading that and
 the Info node it links to, you still want to ensure that the VC
 mode-line information is up-to-date and have also concluded that ~(setq
 auto-revert-check-vc-info t)~ is [[https://github.com/syl20bnr/spacemacs/issues/2172#issuecomment-162698272][too expensive]], then add the [[https://github.com/magit/magit/wiki/Tips-and-Tricks#hook-run-per-file-visiting-buffer-when-magit-status-is-refreshed][above code]]
