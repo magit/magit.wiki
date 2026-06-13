@@ -1,4 +1,9 @@
 # Keep in sync with magit/.github/PULL_REQUEST_TEMPLATE
+
+** Use your own words
+
+Please use your own words. No stochastic parrots.
+
 ** Use a dedicated feature branch
 
 Please use a dedicated feature branch for your feature request,
