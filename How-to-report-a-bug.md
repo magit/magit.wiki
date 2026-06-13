@@ -8,12 +8,15 @@ The reason why this might fix the issue is that updating a package does not caus
 
 ### How to report a bug
 
-Please explain
+Please use your own words.  If you really must use a LLM, at least disclose
+that upfront.
+
+Please describe the following.  It is not necessary to use a strict format
+to do that, i.e., the use of these items as headings is discouraged.
+
 1. what behavior you expected
 2. what behavior you observed
 3. and how we can reproduce the issue.
-
-You do not have follow a fixed format to do that.
 
 ### Useful information
 
@@ -29,7 +32,7 @@ Also post the output of:
 
 ### Reproducing the bug in a clean Emacs/Magit
 
-Before reporting a defect please try to reproduce it using an Emacs instance in which only Magit and its dependencies have been loaded. Other packages or your configuration should not be loaded. This makes it easier to determine whether the issue lays with Magit or something else.
+Before reporting a defect, please try to reproduce it using an Emacs instance, in which only Magit and its dependencies have been loaded. Other packages or your configuration should not be loaded. This makes it easier to determine whether the issue lays with Magit or something else.
 
 If you run Magit from its Git repository, then you can do so using:
 
@@ -45,7 +48,7 @@ to save a shell command to the `kill-ring` and the system's clip-board, which yo
 Finally, if that didn't work and you have installed Magit from Melpa, then run commands similar to the ones above, but use tab completion to replace the various Ns with the correct versions:
 
     $ cd ~/.emacs.d/elpa/magit-N
-    $ emacs -Q --debug-init --eval '(setq debug-on-error t)' -L ../dash-N -L ../git-commit-N -L ../transient-N -L ../with-editor-N -L ../ghub-N -L . -l magit
+    $ emacs -Q --debug-init --eval '(setq debug-on-error t)' -L ../cond-let-N -L ../llama-N -L ../magit-section -L ../seq-N -L ../transient-N -L ../with-editor-N -L . -l magit
 	
 ### Additional debugging tools
 
