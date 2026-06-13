@@ -20,7 +20,7 @@ to merge.  We might want to push additional commits and/or make minor
 changes.  Please make sure the box next to ~Allow edits from
 maintainers~ is checked before creating the pull-request.
 
-** Do NOT use Github to edit files and create commit messages
+** Do not use Github to edit files and create commit messages
 
 Unless you are aware of all the pitfalls and take great care to avoid
 them, the use of Github results in many small defects, including but
