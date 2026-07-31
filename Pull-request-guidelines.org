@@ -1,8 +1,19 @@
-# Keep in sync with magit/.github/PULL_REQUEST_TEMPLATE
-
 ** Use your own words
 
-Please use your own words. No stochastic parrots.
+#+begin_src
+Please use your own words.
+Please use your own brain.
+
+No stochastic parrots!
+No LLMs!
+
+
+ ▐ ▄            ▄▄▄· ▪
+•█▌▐█▪         ▐█ ▀█ ██
+▐█▐▐▌ ▄█▀▄     ▄█▀▀█ ▐█
+██▐█▌▐█▌.▐▌    ▐█ ▪▐▌▐█▌
+▀▀ █▪ ▀█▄▀▪     ▀  ▀ ▀▀▀
+#+end_src
 
 ** Use a dedicated feature branch
 
