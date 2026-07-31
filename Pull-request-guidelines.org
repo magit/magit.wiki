@@ -1,5 +1,3 @@
-** Use your own words
-
 #+begin_src
 Please use your own words.
 Please use your own brain.
